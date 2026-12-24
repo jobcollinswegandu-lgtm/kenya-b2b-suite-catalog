@@ -1,0 +1,9 @@
+{
+  "name": "kenya-b2b-suite-catalog",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "NEXUS FORGE — Kenya B2B SaaS & Self-Hosted Product Catalog Portal",
+  "scripts": {
+    "start": "node src/server.js"
+  }
+}

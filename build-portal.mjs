@@ -1,0 +1,124 @@
+import fs from 'node:fs';
+
+const html = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NEXUS FORGE — Kenya B2B Commercial Software Catalog</title>
+  <style>
+    :root { --bg:#080c14; --card:#101724; --border:#1e293b; --muted:#94a3b8; --accent:#22c55e; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:#f8fafc; padding:28px; }
+    .wrap { max-width:1240px; margin:0 auto; }
+    header { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:18px; margin-bottom:24px; flex-wrap:wrap; gap:12px; }
+    .grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px; display:flex; flex-direction:column; justify-content:space-between; }
+    .top { display:flex; justify-content:space-between; align-items:center; font-size:.72rem; letter-spacing:.04em; margin-bottom:10px; }
+    .cat { color:#38bdf8; font-weight:700; }
+    .st { padding:3px 8px; border-radius:999px; font-weight:700; }
+    .ON { background:#064e3b; color:#6ee7b7; }
+    .OFF { background:#1e293b; color:#94a3b8; }
+    h3 { margin:0 0 8px; font-size:1.18rem; }
+    p { margin:0 0 16px; color:var(--muted); font-size:.86rem; line-height:1.45; }
+    .price { color:#fbbf24; font-weight:700; font-size:.85rem; margin-bottom:12px; }
+    .btns { display:flex; gap:10px; }
+    .open-btn, .btn { flex:1; text-align:center; padding:9px 12px; border-radius:8px; font-weight:700; font-size:.83rem; cursor:pointer; text-decoration:none; border:none; }
+    .open-btn { background:var(--accent); color:#052e16; }
+    .dl-btn { background:#1e293b; color:#e2e8f0; }
+    .lic-box { margin-top:28px; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; }
+    .lic-row { display:grid; grid-template-columns:2fr 1.5fr 1.2fr 1.2fr auto; gap:10px; margin-top:12px; }
+    input, select { background:#0b1120; border:1px solid #334155; color:#fff; padding:9px 12px; border-radius:8px; font-size:.85rem; }
+    .out-key { margin-top:12px; padding:10px 14px; background:#052e16; border:1px solid #166534; color:#86efac; border-radius:8px; font-family:monospace; font-size:.85rem; word-break:break-all; display:none; }
+    @media(max-width:960px){ .grid{grid-template-columns:repeat(2,1fr);} .lic-row{grid-template-columns:1fr;} }
+    @media(max-width:620px){ .grid{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h2 style="margin:0 0 4px;">NEXUS FORGE — Kenya B2B SaaS &amp; Self-Hosted Catalog</h2>
+        <div style="color:var(--muted);font-size:.85rem;">Zero-dependency Node.js engines • M-Pesa Daraja &amp; KRA iTax Ready • Docker &amp; VPS Packaged</div>
+      </div>
+      <div style="color:#4ade80;font-weight:700;font-size:.92rem;">9 Commercial Products Ready</div>
+    </header>
+    <div id="grid" class="grid"></div>
+    <div class="lic-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="margin:0;">Commercial HMAC-SHA256 License Key Issuer</h3>
+        <span style="color:var(--muted);font-size:.8rem;">Instant Buyer Activation Key Generator</span>
+      </div>
+      <div class="lic-row">
+        <input id="clientName" placeholder="Buyer Business Name (e.g. MetroStar Sacco)" />
+        <select id="productSlug"></select>
+        <select id="tier">
+          <option value="SELF_HOSTED_PRO">Self-Hosted Perpetual</option>
+          <option value="SAAS_MONTHLY">SaaS Monthly Plan</option>
+          <option value="ENTERPRISE_MULTI">Enterprise Multi-Branch</option>
+        </select>
+        <input id="expiresAt" value="PERPETUAL" placeholder="PERPETUAL or YYYY-MM-DD" />
+        <button class="open-btn" type="button" onclick="issueKey()">Generate Key</button>
+      </div>
+      <div id="keyOut" class="out-key"></div>
+    </div>
+  </div>
+  <script>
+    const h = (t, a, c) => "<" + t + (a ? " " + a : "") + ">" + (c ?? "") + "</" + t + ">";
+    async function render() {
+      const res = await fetch("/api/catalog");
+      const { products } = await res.json();
+      document.getElementById("grid").innerHTML = products.map((p) =>
+        h("div", 'class="card"',
+          h("div", "",
+            h("div", 'class="top"', h("span", 'class="cat"', p.category) + h("span", 'class="st ' + (p.online ? "ON" : "OFF") + '"', p.online ? "● LIVE :" + p.port : "○ STANDBY :" + p.port)) +
+            h("h3", "", p.name) +
+            h("p", "", p.summary)
+          ) +
+          h("div", "",
+            h("div", 'class="price"', p.priceKes) +
+            h("div", 'class="btns"',
+              h("button", 'type="button" class="open-btn" data-launch="' + p.slug + '"', p.online ? "Open Live App ↗" : "Launch & Open ↗") +
+              h("a", 'class="btn dl-btn" href="/releases/' + p.archive + '"', "TAR.GZ (" + p.sizeKb + " KB)")
+            )
+          )
+        )
+      ).join("");
+      const sel = document.getElementById("productSlug");
+      if (!sel.options.length) {
+        sel.innerHTML = products.map((p) => '<option value="' + p.slug + '">' + p.name + '</option>').join("");
+      }
+    }
+    async function issueKey() {
+      const res = await fetch("/api/license/issue", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          clientName: document.getElementById("clientName").value || "Nairobi Client Ltd",
+          productSlug: document.getElementById("productSlug").value,
+          tier: document.getElementById("tier").value,
+          expiresAt: document.getElementById("expiresAt").value || "PERPETUAL"
+        })
+      });
+      const data = await res.json();
+      const box = document.getElementById("keyOut");
+      box.style.display = "block";
+      box.textContent = "ISSUED LICENSE KEY: " + data.licenseKey;
+    }
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("grid").addEventListener("click", async (e) => {
+        const btn = e.target.closest("[data-launch]");
+        if (!btn) return;
+        const slug = btn.getAttribute("data-launch");
+        const res = await fetch("/api/launch/" + slug, { method: "POST" });
+        const data = await res.json();
+        if (data.url) window.open(data.url, "_blank");
+        setTimeout(render, 600);
+      });
+      render();
+    });
+  </script>
+</body>
+</html>`;
+
+fs.writeFileSync('public/index.html', html);
+console.log('Generated 9-Product Master Catalog + HMAC License Key UI');
