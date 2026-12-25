@@ -109,6 +109,116 @@ const PRODUCTS = [
     category: 'CONSTRUCTION, REAL ESTATE & CONTRACTOR ERP',
     priceKes: 'KES 30,000 (Self-Hosted) / KES 5,500/mo',
     summary: 'BOQ budget variance tracking, hardware material delivery ledger & weekly fundi M-Pesa B2C wage CSV exports.'
+  },
+  {
+    slug: 'mzigotrack-ke',
+    name: 'MzigoTrack KE',
+    port: 5400,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'mzigotrack-ke'),
+    archive: 'mzigotrack-ke-v1.0.0.tar.gz',
+    category: 'LOGISTICS, COURIER & FLEET WAYBILL ERP',
+    priceKes: 'KES 28,000 (Self-Hosted) / KES 5,000/mo',
+    summary: "Parcel waybill barcode tracking, rider M-Pesa COD reconciliation, hub manifest dispatch, and SMS delivery alerts."
+  },
+  {
+    slug: 'visimapay-ke',
+    name: 'VisimaPay KE',
+    port: 5500,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'visimapay-ke'),
+    archive: 'visimapay-ke-v1.0.0.tar.gz',
+    category: 'WATER UTILITY, BOREHOLE & ESTATE METERING ERP',
+    priceKes: 'KES 26,000 (Self-Hosted) / KES 4,800/mo',
+    summary: "Borehole & water vendor cubic-meter meter billing, M-Pesa Paybill auto-receipting, disconnection notices, and arrears CSV exports."
+  },
+  {
+    slug: 'dawavault-ke',
+    name: 'DawaVault KE',
+    port: 5600,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'dawavault-ke'),
+    archive: 'dawavault-ke-v1.0.0.tar.gz',
+    category: 'PHARMACY, CHEMIST & PPB BATCH INVENTORY ERP',
+    priceKes: 'KES 30,000 (Self-Hosted) / KES 5,500/mo',
+    summary: "Pharmacy & Poisons Board (PPB) batch/expiry FEFO tracking, controlled-drug register, POS M-Pesa checkout, and KRA eTIMS CSV exports."
+  },
+  {
+    slug: 'chamaledger-ke',
+    name: 'ChamaLedger KE',
+    port: 5700,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'chamaledger-ke'),
+    archive: 'chamaledger-ke-v1.0.0.tar.gz',
+    category: 'CHAMA, TABLE BANKING & INVESTMENT CLUB ERP',
+    priceKes: 'KES 25,000 (Self-Hosted) / KES 4,500/mo',
+    summary: "Automated merry-go-round payout rotation, table-banking loan & interest ledger, member fine tracker, and M-Pesa C2B contribution CSV exports."
+  },
+  {
+    slug: 'wakilicase-ke',
+    name: 'WakiliCase KE',
+    port: 5800,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'wakilicase-ke'),
+    archive: 'wakilicase-ke-v1.0.0.tar.gz',
+    category: 'LEGAL PRACTICE & ADVOCATES CHAMBERS ERP',
+    priceKes: 'KES 40,000 (Self-Hosted) / KES 7,000/mo',
+    summary: "Court docket & cause-list tracker, client trust/retainer ledger, Advocates Remuneration Order (ARO) fee estimator, and KRA eTIMS fee-note CSV exports."
+  },
+  {
+    slug: 'mafutafleet-ke',
+    name: 'MafutaFleet KE',
+    port: 5900,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'mafutafleet-ke'),
+    archive: 'mafutafleet-ke-v1.0.0.tar.gz',
+    category: 'PETROL STATION & FUEL DEPOT FORECOURT ERP',
+    priceKes: 'KES 45,000 (Self-Hosted) / KES 8,000/mo',
+    summary: "Underground tank dip-stick vs. pump meter variance reconciliation, shift attendant M-Pesa Till drops, corporate fleet credit cards, and EPRA compliance logs."
+  },
+  {
+    slug: 'bimabroker-ke',
+    name: 'BimaBroker KE',
+    port: 6000,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'bimabroker-ke'),
+    archive: 'bimabroker-ke-v1.0.0.tar.gz',
+    category: 'INSURANCE AGENCY & BROKERAGE ERP',
+    priceKes: 'KES 38,000 (Self-Hosted) / KES 6,500/mo',
+    summary: "Motor PSV/Private & Medical policy renewal pipeline, IRA commission & premium remittance ledger, insurer bordereaux CSV exports, and expiry alerts."
+  },
+  {
+    slug: 'hospitalitypos-ke',
+    name: 'HospitalityPOS KE',
+    port: 6100,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'hospitalitypos-ke'),
+    archive: 'hospitalitypos-ke-v1.0.0.tar.gz',
+    category: 'RESTAURANT, LOUNGE & HOSPITALITY POS ERP',
+    priceKes: 'KES 35,000 (Self-Hosted) / KES 6,000/mo',
+    summary: "Table & waiter order tracking, M-Pesa Till instant payment verification, bar/kitchen stock variance control, and 16% VAT + 2% Tourism Catering Levy Z-reports."
+  },
+  {
+    slug: 'microlend-ke',
+    name: 'MicroLend KE',
+    port: 6200,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'microlend-ke'),
+    archive: 'microlend-ke-v1.0.0.tar.gz',
+    category: 'DIGITAL CREDIT (DCP), MFI & LOGBOOK LENDING ERP',
+    priceKes: 'KES 48,000 (Self-Hosted) / KES 8,500/mo',
+    summary: "CBK-compliant loan origination, CRB clearance & collateral/logbook registry, reducing-balance/flat repayment schedules, and M-Pesa B2C/C2B arrears tracking."
+  },
+  {
+    slug: 'coldchain-agro-ke',
+    name: 'ColdChain Agro KE',
+    port: 6300,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'coldchain-agro-ke'),
+    archive: 'coldchain-agro-ke-v1.0.0.tar.gz',
+    category: 'DAIRY COOPERATIVE, HORTICULTURE & COLD-ROOM ERP',
+    priceKes: 'KES 42,000 (Self-Hosted) / KES 7,500/mo',
+    summary: "Farmer morning/evening milk weight & quality grading, cold-room batch traceability, agrovet input deductions, and bi-weekly M-Pesa B2C farmer payout CSVs."
+  },
+  {
+    slug: 'clearanceport-ke',
+    name: 'ClearancePort KE',
+    port: 6400,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'clearanceport-ke'),
+    archive: 'clearanceport-ke-v1.0.0.tar.gz',
+    category: 'CLEARING, FORWARDING & MOMBASA PORT LOGISTICS ERP',
+    priceKes: 'KES 50,000 (Self-Hosted) / KES 9,000/mo',
+    summary: "KRA iCMS IDF & Customs Entry tracker, KPA port storage demurrage countdowns, shipping-line Delivery Order (DO) fees, and client agency fee invoices."
   }
 ];
 

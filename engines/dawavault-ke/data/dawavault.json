@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "product": "DawaVault KE",
+    "version": "1.0.0",
+    "currency": "KES"
+  },
+  "batches": [
+    {
+      "id": "BAT-101",
+      "drugName": "Amoxicillin 500mg Caps (20s)",
+      "batchNo": "AMX-2026-08",
+      "expiryDate": "2027-02-10",
+      "qtyInStock": 42,
+      "unitPriceKes": 350,
+      "vatRate": 0,
+      "controlled": true
+    },
+    {
+      "id": "BAT-102",
+      "drugName": "Coartem 20/120 Tabs (24s)",
+      "batchNo": "CTM-9912",
+      "expiryDate": "2027-09-30",
+      "qtyInStock": 65,
+      "unitPriceKes": 550,
+      "vatRate": 0,
+      "controlled": false
+    },
+    {
+      "id": "BAT-103",
+      "drugName": "Panadol Extra (10s)",
+      "batchNo": "PND-4410",
+      "expiryDate": "2027-11-15",
+      "qtyInStock": 120,
+      "unitPriceKes": 150,
+      "vatRate": 0.16,
+      "controlled": false
+    }
+  ],
+  "sales": [
+    {
+      "id": "SLE-5001",
+      "etimsCuNo": "KRAETIM-8829104",
+      "batchId": "BAT-102",
+      "drugName": "Coartem 20/120 Tabs (24s)",
+      "qty": 2,
+      "totalKes": 1100,
+      "vatKes": 0,
+      "paymentMethod": "MPESA",
+      "paymentRef": "SLN912X80A",
+      "prescriberReg": "",
+      "patientName": "Walk-in Customer",
+      "soldAt": "2026-12-25T09:00:00Z"
+    }
+  ]
+}

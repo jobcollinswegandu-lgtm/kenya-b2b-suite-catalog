@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MzigoTrack KE — Commercial Fleet & Cargo Ledger</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0b1120; color: #f8fafc; margin: 0; padding: 24px; }
+    header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; padding-bottom: 16px; margin-bottom: 24px; }
+    .badge { background: #10b981; color: #022c22; padding: 4px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: #111827; border: 1px solid #1f2937; border-radius: 10px; padding: 16px; }
+    .card h3 { margin: 0 0 8px; font-size: 13px; color: #94a3b8; text-transform: uppercase; }
+    .card .val { font-size: 24px; font-weight: 700; }
+    .warn { color: #f59e0b; } .danger { color: #ef4444; } .ok { color: #10b981; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid #1f2937; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    input, select, button { padding: 8px 10px; border-radius: 6px; border: 1px solid #334155; background: #0f172a; color: #fff; margin: 4px 0; width: 100%; box-sizing: border-box; }
+    button { background: #2563eb; border: none; font-weight: 600; cursor: pointer; margin-top: 8px; }
+    a.btn { background: #059669; color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 style="margin:0;">MzigoTrack KE <span class="badge">PORT 5500 • LIVE</span></h1>
+      <small style="color:#94a3b8;">NTSA Compliance, Fuel-Theft Anomaly Engine & M-Pesa Freight Reconciliation</small>
+    </div>
+    <a class="btn" href="/api/export/trips.csv">Export Trips CSV</a>
+  </header>
+
+  <div class="grid" id="kpis"></div>
+
+  <div class="cols">
+    <div class="card">
+      <h2 style="margin-top:0;font-size:16px;">Log Freight Trip & M-Pesa Settlement</h2>
+      <form id="tripForm">
+        <select name="truckId" id="tripTruck"></select>
+        <input name="route" placeholder="Route (e.g. Mombasa -> Nairobi ICD)" required />
+        <input name="clientName" placeholder="Clearing Agent / Client Name" required />
+        <input name="waybillNo" placeholder="Waybill / Container No." required />
+        <input name="freightFeeKes" type="number" placeholder="Agreed Freight Fee (KES)" required />
+        <input name="paidKes" type="number" placeholder="Paid Amount (KES)" required />
+        <input name="mpesaRef" placeholder="M-Pesa / Bank Ref (e.g. SLK901P2)" />
+        <input name="driverAllowanceKes" type="number" placeholder="Driver Mileage Allowance (KES)" value="0" />
+        <input name="roadTollKes" type="number" placeholder="Expressway / Weighbridge Tolls (KES)" value="0" />
+        <input name="fuelCostKes" type="number" placeholder="Trip Fuel Cost (KES)" value="0" />
+        <button type="submit">Record Trip</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0;font-size:16px;">Log Diesel Refill & Check Siphoning</h2>
+      <form id="fuelForm">
+        <select name="truckId" id="fuelTruck"></select>
+        <input name="station" placeholder="Fuel Station (e.g. Total Maungu)" required />
+        <input name="receiptNo" placeholder="ETR / eTIMS Receipt No." required />
+        <input name="litres" type="number" step="0.1" placeholder="Litres Filled" required />
+        <input name="costKes" type="number" placeholder="Total Fuel Cost (KES)" required />
+        <input name="odometerStart" type="number" placeholder="Previous Odometer (km)" required />
+        <input name="odometerEnd" type="number" placeholder="Current Odometer (km)" required />
+        <button type="submit">Verify Fuel Efficiency</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:20px;">
+    <h2 style="margin-top:0;font-size:16px;">NTSA Compliance & Fuel Anomaly Alerts</h2>
+    <div id="alerts"></div>
+  </div>
+
+  <div class="card" style="margin-top:20px;">
+    <h2 style="margin-top:0;font-size:16px;">Recent Freight Trips</h2>
+    <table>
+      <thead><tr><th>Waybill</th><th>Truck</th><th>Route</th><th>Client</th><th>Freight</th><th>Paid (M-Pesa)</th><th>Status</th></tr></thead>
+      <tbody id="tripRows"></tbody>
+    </table>
+  </div>
+
+  <script>
+    async function load() {
+      const res = await fetch("/api/state");
+      const data = await res.json();
+      const s = data.summary;
+
+      document.getElementById("kpis").innerHTML = `
+        <div class="card"><h3>Active Fleet</h3><div class="val">${s.fleetCount} Trucks</div></div>
+        <div class="card"><h3>Collected Freight</h3><div class="val ok">KES ${s.totalRevenueKes.toLocaleString()}</div></div>
+        <div class="card"><h3>Net Operating Margin</h3><div class="val">KES ${s.netOperatingMarginKes.toLocaleString()}</div></div>
+        <div class="card"><h3>Compliance & Fuel Alerts</h3><div class="val ${s.complianceAlertsCount + s.fuelAnomaliesCount > 0 ? "danger" : "ok"}">${s.complianceAlertsCount + s.fuelAnomaliesCount} Flagged</div></div>
+      `;
+
+      const opts = data.trucks.map(t => `<option value="${t.id}">${t.regNo} — ${t.model}</option>`).join("");
+      document.getElementById("tripTruck").innerHTML = opts;
+      document.getElementById("fuelTruck").innerHTML = opts;
+
+      const alertHtml = [
+        ...s.complianceAlerts.map(a => `<p class="warn"><strong>[NTSA / DOCS]</strong> ${a.regNo}: ${a.type} expires on ${a.expiryDate} (${a.daysRemaining} days left)</p>`),
+        ...s.fuelAnomalies.map(f => `<p class="danger"><strong>[FUEL SIPHON ALERT]</strong> ${f.truckId} at ${f.station}: ${f.anomalyReason}</p>`)
+      ].join("") || "<p class=ok>All trucks compliant and within fuel baseline.</p>";
+      document.getElementById("alerts").innerHTML = alertHtml;
+
+      document.getElementById("tripRows").innerHTML = data.trips.map(t => `
+        <tr>
+          <td>${t.waybillNo}</td><td>${t.truckId}</td><td>${t.route}</td><td>${t.clientName}</td>
+          <td>KES ${t.freightFeeKes.toLocaleString()}</td>
+          <td>KES ${t.paidKes.toLocaleString()} (${t.mpesaRef || "PENDING"})</td>
+          <td>${t.status}</td>
+        </tr>
+      `).join("");
+    }
+
+    document.getElementById("tripForm").onsubmit = async (e) => {
+      e.preventDefault();
+      const body = Object.fromEntries(new FormData(e.target));
+      await fetch("/api/trips", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      e.target.reset(); load();
+    };
+
+    document.getElementById("fuelForm").onsubmit = async (e) => {
+      e.preventDefault();
+      const body = Object.fromEntries(new FormData(e.target));
+      await fetch("/api/fuel", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      e.target.reset(); load();
+    };
+
+    new EventSource("/api/events").addEventListener("update", load);
+    load();
+  </script>
+</body>
+</html>

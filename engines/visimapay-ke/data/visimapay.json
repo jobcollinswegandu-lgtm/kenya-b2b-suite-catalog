@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "product": "VisimaPay KE",
+    "version": "1.0.0",
+    "currency": "KES",
+    "standingChargeKes": 250
+  },
+  "boreholeLogs": [
+    {
+      "id": "BH-01",
+      "date": "2026-12-24",
+      "masterStartM3": 18400,
+      "masterEndM3": 18720,
+      "pumpedM3": 320
+    }
+  ],
+  "accounts": [
+    {
+      "id": "ACC-101",
+      "meterNo": "MTR-101",
+      "accountRef": "HSE-A1",
+      "customerName": "Grace Wanjiku",
+      "phone": "254712111222",
+      "zone": "Kahawa Sukari Phase 2",
+      "prevReadingM3": 410,
+      "currReadingM3": 432,
+      "balanceKes": 3310,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "ACC-102",
+      "meterNo": "MTR-102",
+      "accountRef": "HSE-B4",
+      "customerName": "David Ochieng",
+      "phone": "254722333444",
+      "zone": "Kahawa Sukari Phase 2",
+      "prevReadingM3": 890,
+      "currReadingM3": 928,
+      "balanceKes": 8450,
+      "status": "OVERDUE"
+    }
+  ],
+  "payments": [
+    {
+      "id": "PAY-901",
+      "accountRef": "HSE-A1",
+      "mpesaReceipt": "SLM419K82Q",
+      "amountKes": 2500,
+      "payerPhone": "0712111222",
+      "matched": true,
+      "paidAt": "2026-12-23T10:15:00Z"
+    }
+  ]
+}

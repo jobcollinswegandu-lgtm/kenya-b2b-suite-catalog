@@ -38,12 +38,7 @@
         <h2 style="margin:0 0 4px;">NEXUS FORGE — Kenya B2B SaaS &amp; Self-Hosted Catalog</h2>
         <div style="color:var(--muted);font-size:.85rem;">Zero-dependency Node.js engines • M-Pesa Daraja &amp; KRA iTax Ready • Docker &amp; VPS Packaged</div>
       </div>
-      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-    <a class="btn dl-btn" href="/pitch" target="_blank">Sales Pitch Kit ↗</a>
-    <a class="btn dl-btn" href="/manual" target="_blank">Buyer Manual (PDF) ↗</a>
-    <a class="btn dl-btn" href="/releases/install.sh">VPS install.sh</a>
-    <span style="color:#4ade80;font-weight:700;font-size:.9rem;">10 Commercial Products Ready</span>
-  </div>
+      <div style="color:#4ade80;font-weight:700;font-size:.92rem;">9 Commercial Products Ready</div>
     </header>
     <div id="grid" class="grid"></div>
     <div class="lic-box">
@@ -64,15 +59,6 @@
       </div>
       <div id="keyOut" class="out-key"></div>
     </div>
-  
-    <div class="lic-box">
-      <div style="display:flex;justify-content:space-between;align-items:center;">
-        <h3 style="margin:0;">Issued Licenses &amp; Webhook Sales Ledger</h3>
-        <span style="color:var(--muted);font-size:.8rem;">Auto-populated via /api/webhook/payment</span>
-      </div>
-      <div id="salesList" style="margin-top:12px;font-size:.83rem;color:#cbd5e1;">No webhook sales recorded yet.</div>
-    </div>
-
   </div>
   <script>
     const h = (t, a, c) => "<" + t + (a ? " " + a : "") + ">" + (c ?? "") + "</" + t + ">";
@@ -127,17 +113,7 @@
         setTimeout(render, 600);
       });
       render();
-      loadSales();
     });
-
-    async function loadSales() {
-      const res = await fetch("/api/sales");
-      const { sales } = await res.json();
-      const el = document.getElementById("salesList");
-      if (!sales || !sales.length) return;
-      el.innerHTML = sales.map(s => "<div style=\"padding:8px 0;border-bottom:1px solid #1e293b;\"><strong>" + s.clientName + "</strong> • " + s.productSlug + " • KES " + Number(s.amountKes).toLocaleString() + " (" + s.provider + ")<br><code style=\"color:#86efac;\">" + s.licenseKey + "</code></div>").join("");
-    }
-
   </script>
 </body>
 </html>

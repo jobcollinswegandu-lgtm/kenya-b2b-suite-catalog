@@ -140,10 +140,98 @@ const GUIDES = [
       'Export net monthly M-Pesa B2C bulk farmer payout CSVs with zero manual spreadsheet errors.'
     ],
     endpoints: ['GET /api/state (Farmer Intake Ledger)', 'POST /api/intake (Log Delivery & Credit)', 'GET /api/export/b2c-payout (M-Pesa B2C Payout CSV)']
+  },
+  {
+    slug: 'mjenzisite-ke',
+    name: 'MjenziSite KE',
+    port: 5300,
+    dir: path.join(HOME, 'mjenzisite-ke'),
+    archive: 'mjenzisite-ke-v1.0.0.tar.gz',
+    price: "KES 30,000 (Self-Hosted) / KES 5,500/mo",
+    buyer: "Construction Contractors, Real Estate Developers, Hardware Yards & Quantity Surveyors",
+    setupSteps: ["Create active construction site BOQ phases.","Log daily deliveries and fundi attendance.","Export weekly M-Pesa B2C fundi payroll CSVs."],
+    endpoints: ["GET /api/state","POST /api/deliveries","GET /api/export/csv"]
+  },
+  {
+    slug: 'mzigotrack-ke',
+    name: 'MzigoTrack KE',
+    port: 5400,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'mzigotrack-ke'),
+    archive: 'mzigotrack-ke-v1.0.0.tar.gz',
+    price: "KES 28,000 (Self-Hosted) / KES 5,000/mo",
+    buyer: "Upcountry Courier Companies, Sacco Parcel Desks & Riders",
+    setupSteps: ["Configure origin/destination towns and tariffs.","Generate waybills and scan parcels.","Reconcile rider M-Pesa COD collections via CSV."],
+    endpoints: ["GET /api/state","POST /api/waybills","GET /api/export/csv"]
+  },
+  {
+    slug: 'visimapay-ke',
+    name: 'VisimaPay KE',
+    port: 5500,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'visimapay-ke'),
+    archive: 'visimapay-ke-v1.0.0.tar.gz',
+    price: "KES 26,000 (Self-Hosted) / KES 4,800/mo",
+    buyer: "Private Borehole Operators, Community Water Projects & Estate Vendors",
+    setupSteps: ["Register customer meter numbers and tariffs.","Submit monthly meter readings.","Export aging arrears schedules in CSV format."],
+    endpoints: ["GET /api/state","POST /api/readings","GET /api/export/csv"]
+  },
+  {
+    slug: 'dawavault-ke',
+    name: 'DawaVault KE',
+    port: 5600,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'dawavault-ke'),
+    archive: 'dawavault-ke-v1.0.0.tar.gz',
+    price: "KES 30,000 (Self-Hosted) / KES 5,500/mo",
+    buyer: "Retail Chemists, Hospital Pharmacies & Wholesale Distributors",
+    setupSteps: ["Import drug formulary with PPB batch numbers.","Dispense items with automatic FEFO expiry alerts.","Export PPB controlled-drug and KRA eTIMS CSVs."],
+    endpoints: ["GET /api/state","POST /api/dispense","GET /api/export/csv"]
+  },
+  {
+    slug: 'chamaledger-ke',
+    name: 'ChamaLedger KE',
+    port: 5700,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'chamaledger-ke'),
+    archive: 'chamaledger-ke-v1.0.0.tar.gz',
+    price: "KES 25,000 (Self-Hosted) / KES 4,500/mo",
+    buyer: "Investment Chamas, Table Banking Groups, Welfare Associations & Merry-Go-Rounds",
+    setupSteps: ["Configure monthly contribution target and merry-go-round rotation.","Record M-Pesa C2B Paybill contributions and table-banking loans.","Export audited member equity CSV sheets for AGM sign-off."],
+    endpoints: ["GET /api/state","POST /api/records","GET /api/export/csv"]
+  },
+  {
+    slug: 'wakilicase-ke',
+    name: 'WakiliCase KE',
+    port: 5800,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'wakilicase-ke'),
+    archive: 'wakilicase-ke-v1.0.0.tar.gz',
+    price: "KES 40,000 (Self-Hosted) / KES 7,000/mo",
+    buyer: "Law Firms, Advocates Chambers, Conveyancing Practices & Corporate Legal Departments",
+    setupSteps: ["Register chamber advocates, LSK practice numbers, and client trust accounts.","Log High Court, ELRC, and ELC matters with next cause-list dates.","Export KRA eTIMS legal billing CSV schedules."],
+    endpoints: ["GET /api/state","POST /api/records","GET /api/export/csv"]
+  },
+  {
+    slug: 'mafutafleet-ke',
+    name: 'MafutaFleet KE',
+    port: 5900,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'mafutafleet-ke'),
+    archive: 'mafutafleet-ke-v1.0.0.tar.gz',
+    price: "KES 45,000 (Self-Hosted) / KES 8,000/mo",
+    buyer: "Independent Petrol Stations, Oil Marketing Depots, Commercial Fleet Yards & LPG Distributors",
+    setupSteps: ["Configure underground tank capacities (PMS, AGO, IK, LPG) and pump nozzles.","Enter opening/closing pump totalizers and dip readings per shift.","Reconcile M-Pesa Till drops against fleet credit LPOs via CSV."],
+    endpoints: ["GET /api/state","POST /api/records","GET /api/export/csv"]
+  },
+  {
+    slug: 'bimabroker-ke',
+    name: 'BimaBroker KE',
+    port: 6000,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'bimabroker-ke'),
+    archive: 'bimabroker-ke-v1.0.0.tar.gz',
+    price: "KES 38,000 (Self-Hosted) / KES 6,500/mo",
+    buyer: "IRA-Licensed Insurance Agencies, Bancassurance Desks, Motor Cover Brokers & Medical Underwriters",
+    setupSteps: ["Register partner underwriters (APA, Jubilee, Britam, Old Mutual, CIC).","Capture policy schedules, AKI certificates, and renewal dates.","Export monthly insurer bordereaux and IRA commission CSV reports."],
+    endpoints: ["GET /api/state","POST /api/records","GET /api/export/csv"]
   }
 ];
 
-let masterDoc = `# NEXUS FORGE — Kenya B2B Commercial Software Suite\n## Complete Buyer Onboarding & Deployment Playbook (All 9 Products)\n\n`;
+let masterDoc = `# NEXUS FORGE — Kenya B2B Commercial Software Suite\n## Complete Buyer Onboarding & Deployment Playbook (All 17 Products)\n\n`;
 masterDoc += `**System Requirements (Self-Hosted VPS or Local Server):**\n- Ubuntu 22.04 / 24.04 LTS (or Debian 12 / Windows WSL2)\n- Node.js v20+ (Zero external \`npm install\` dependencies required)\n- 512 MB RAM minimum • Atomic JSON file persistence included\n\n---\n\n`;
 
 for (const g of GUIDES) {

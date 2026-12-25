@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "product": "MzigoTrack KE",
+    "version": "1.0.0",
+    "currency": "KES"
+  },
+  "trucks": [
+    {
+      "id": "TRK-001",
+      "regNo": "KDJ 418M",
+      "model": "Isuzu FRR 90",
+      "driverName": "Peter Kamau",
+      "driverPhone": "0712345678",
+      "expectedKmPerLitre": 4.8,
+      "ntsaInspectionExpiry": "2027-01-12",
+      "insuranceExpiry": "2027-02-28",
+      "speedGovernorExpiry": "2027-01-05",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "TRK-002",
+      "regNo": "KDL 902X",
+      "model": "Mercedes Actros 2545",
+      "driverName": "Hassan Omar",
+      "driverPhone": "0722987654",
+      "expectedKmPerLitre": 3.1,
+      "ntsaInspectionExpiry": "2026-12-30",
+      "insuranceExpiry": "2027-04-15",
+      "speedGovernorExpiry": "2027-03-10",
+      "status": "ON_TRIP"
+    }
+  ],
+  "trips": [
+    {
+      "id": "TRP-1001",
+      "truckId": "TRK-002",
+      "route": "Mombasa Port -> ICD Embakasi",
+      "clientName": "Pwani Clearing & Forwarding",
+      "waybillNo": "WB-88412",
+      "freightFeeKes": 95000,
+      "mpesaRef": "SLK892J10P",
+      "paidKes": 95000,
+      "driverAllowanceKes": 8500,
+      "roadTollKes": 4500,
+      "fuelCostKes": 28500,
+      "status": "COMPLETED",
+      "createdAt": "2026-12-24T08:30:00Z"
+    }
+  ],
+  "fuelLogs": [
+    {
+      "id": "FUEL-501",
+      "truckId": "TRK-002",
+      "station": "Rubis Mtito Andei",
+      "receiptNo": "RB-44910",
+      "litres": 155,
+      "costKes": 28500,
+      "odometerStart": 142100,
+      "odometerEnd": 142460,
+      "actualKmPerLitre": 2.32,
+      "anomalyFlag": true,
+      "anomalyReason": "Efficiency 2.32 km/L is 25.2% below baseline (3.1 km/L)",
+      "loggedAt": "2026-12-24T14:15:00Z"
+    }
+  ]
+}
