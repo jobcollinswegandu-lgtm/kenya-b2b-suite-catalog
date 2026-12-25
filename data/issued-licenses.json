@@ -1,0 +1,172 @@
+{
+  "issued": [
+    {
+      "key": "NXF-CLEARANCEPORT-KE-PRO-20261225CA9E-5B133ABC",
+      "slug": "clearanceport-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-COLDCHAIN-AGRO-KE-PRO-202612255FAB-AF4C3511",
+      "slug": "coldchain-agro-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-MICROLEND-KE-PRO-20261225F5D0-8F49A43D",
+      "slug": "microlend-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-HOSPITALITYPOS-KE-PRO-2026122590ED-96D7D09B",
+      "slug": "hospitalitypos-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-BIMABROKER-KE-PRO-202612250D4D-CC4B12E5",
+      "slug": "bimabroker-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-MAFUTAFLEET-KE-PRO-20261225517E-FECBA33D",
+      "slug": "mafutafleet-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-WAKILICASE-KE-PRO-2026122540BD-8AB14D0B",
+      "slug": "wakilicase-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-CHAMALEDGER-KE-PRO-202612256AEE-8A3EAA94",
+      "slug": "chamaledger-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-DAWAVAULT-KE-PRO-20261225BBC6-8F3AF5F3",
+      "slug": "dawavault-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-VISIMAPAY-KE-PRO-202612255951-8142E9DD",
+      "slug": "visimapay-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-MZIGOTRACK-KE-PRO-20261225283F-87B08CFB",
+      "slug": "mzigotrack-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-MJENZISITE-KE-PRO-20261225D28E-F6898695",
+      "slug": "mjenzisite-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-AGROSOKO-ERP-PRO-20261225662F-0B46D268",
+      "slug": "agrosoko-erp",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-AFYACLINIC-KE-PRO-202612259A52-E9E023E3",
+      "slug": "afyaclinic-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-SACCOROUTE-KE-PRO-202612256EF4-466C360D",
+      "slug": "saccoroute-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-SHULEFEES-KE-PRO-202612252F94-283DE224",
+      "slug": "shulefees-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-CHAMAVAULT-KE-PRO-202612252BCD-9A9F339D",
+      "slug": "chamavault-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.664Z"
+    },
+    {
+      "key": "NXF-DUKASTOCK-KE-PRO-2026122593D9-4900C9EE",
+      "slug": "dukastock-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.663Z"
+    },
+    {
+      "key": "NXF-KEJALEDGER-PRO-20261225A551-516D1C4A",
+      "slug": "kejaledger",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.663Z"
+    },
+    {
+      "key": "NXF-PESAPAYROLL-KE-PRO-202612258833-EE4E28F6",
+      "slug": "pesapayroll-ke",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.663Z"
+    },
+    {
+      "key": "NXF-PESATAX-ETIMS-PRO-2026122544FA-869AEC45",
+      "slug": "pesatax-etims",
+      "tier": "PRO",
+      "client": "NEXUS Master Demo Pack",
+      "amountKes": 0,
+      "issuedAt": "2026-12-25T20:27:29.663Z"
+    }
+  ]
+}
