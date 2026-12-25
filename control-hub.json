@@ -1,0 +1,5227 @@
+{
+  "nextTestPort": 4167,
+  "nextProdPort": 5167,
+  "projects": {
+    "01-Web-and-Platform-Hubs/cinema-hub": {
+      "id": "01-Web-and-Platform-Hubs/cinema-hub",
+      "category": "01-Web-and-Platform-Hubs",
+      "slug": "cinema-hub",
+      "realDir": "/home/administrator/cinema-hub",
+      "testPort": 4100,
+      "prodPort": 5100,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Cinema Hub",
+        "summary": "Full-stack Cinema Hub web platform with real-time API endpoints and production server.",
+        "marketPriceUsd": 79,
+        "hotChannels": [
+          "SaaS Direct",
+          "LemonSqueezy",
+          "Flippa"
+        ],
+        "hotBadge": "HIGH TICKET",
+        "deployTarget": "Render / Railway / DigitalOcean Docker",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "01-Web-and-Platform-Hubs/control-hub": {
+      "id": "01-Web-and-Platform-Hubs/control-hub",
+      "category": "01-Web-and-Platform-Hubs",
+      "slug": "control-hub",
+      "realDir": "/home/administrator/control-hub",
+      "testPort": 4101,
+      "prodPort": 5101,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Control Hub",
+        "summary": "Unified Test & Production Process Control Hub for Workspace Projects",
+        "marketPriceUsd": 79,
+        "hotChannels": [
+          "SaaS Direct",
+          "LemonSqueezy",
+          "Flippa"
+        ],
+        "hotBadge": "HIGH TICKET",
+        "deployTarget": "Render / Railway / DigitalOcean Docker",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "01-Web-and-Platform-Hubs/market-wallet-hub": {
+      "id": "01-Web-and-Platform-Hubs/market-wallet-hub",
+      "category": "01-Web-and-Platform-Hubs",
+      "slug": "market-wallet-hub",
+      "realDir": "/home/administrator/market-wallet-hub",
+      "testPort": 4102,
+      "prodPort": 5102,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Market Wallet Hub",
+        "summary": "Full-stack Market Wallet Hub web platform with real-time API endpoints and production server.",
+        "marketPriceUsd": 79,
+        "hotChannels": [
+          "SaaS Direct",
+          "LemonSqueezy",
+          "Flippa"
+        ],
+        "hotBadge": "HIGH TICKET",
+        "deployTarget": "Render / Railway / DigitalOcean Docker",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "01-Web-and-Platform-Hubs/matatupulse-app": {
+      "id": "01-Web-and-Platform-Hubs/matatupulse-app",
+      "category": "01-Web-and-Platform-Hubs",
+      "slug": "matatupulse-app",
+      "realDir": "/home/administrator/matatupulse-app",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Matatupulse App",
+        "summary": "Offline Nairobi Matatu Route, Stage & Fare Calculator",
+        "marketPriceUsd": 79,
+        "hotChannels": [
+          "SaaS Direct",
+          "LemonSqueezy",
+          "Flippa"
+        ],
+        "hotBadge": "HIGH TICKET",
+        "deployTarget": "Render / Railway / DigitalOcean Docker",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "01-Web-and-Platform-Hubs/matchday-hub": {
+      "id": "01-Web-and-Platform-Hubs/matchday-hub",
+      "category": "01-Web-and-Platform-Hubs",
+      "slug": "matchday-hub",
+      "realDir": "/home/administrator/matchday-hub",
+      "testPort": 4103,
+      "prodPort": 5103,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Matchday Hub",
+        "summary": "Zero-dependency real-time football scoreboard, multi-league fixture tracker, and SSE live match center.",
+        "marketPriceUsd": 79,
+        "hotChannels": [
+          "SaaS Direct",
+          "LemonSqueezy",
+          "Flippa"
+        ],
+        "hotBadge": "HIGH TICKET",
+        "deployTarget": "Render / Railway / DigitalOcean Docker",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "01-Web-and-Platform-Hubs/paypulse-checkout": {
+      "id": "01-Web-and-Platform-Hubs/paypulse-checkout",
+      "category": "01-Web-and-Platform-Hubs",
+      "slug": "paypulse-checkout",
+      "realDir": "/home/administrator/paypulse-checkout",
+      "testPort": 4104,
+      "prodPort": 5104,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Paypulse Checkout",
+        "summary": "Zero-dependency M-Pesa & Paystack micro-checkout, license generator, and webhook relay SaaS",
+        "marketPriceUsd": 79,
+        "hotChannels": [
+          "SaaS Direct",
+          "LemonSqueezy",
+          "Flippa"
+        ],
+        "hotBadge": "HIGH TICKET",
+        "deployTarget": "Render / Railway / DigitalOcean Docker",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "01-Web-and-Platform-Hubs/pesapulse-app": {
+      "id": "01-Web-and-Platform-Hubs/pesapulse-app",
+      "category": "01-Web-and-Platform-Hubs",
+      "slug": "pesapulse-app",
+      "realDir": "/home/administrator/pesapulse-app",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Pesapulse App",
+        "summary": "Full-stack Pesapulse App web platform with real-time API endpoints and production server.",
+        "marketPriceUsd": 79,
+        "hotChannels": [
+          "SaaS Direct",
+          "LemonSqueezy",
+          "Flippa"
+        ],
+        "hotBadge": "HIGH TICKET",
+        "deployTarget": "Render / Railway / DigitalOcean Docker",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "01-Web-and-Platform-Hubs/pulsewire-hub": {
+      "id": "01-Web-and-Platform-Hubs/pulsewire-hub",
+      "category": "01-Web-and-Platform-Hubs",
+      "slug": "pulsewire-hub",
+      "realDir": "/home/administrator/pulsewire-hub",
+      "testPort": 4105,
+      "prodPort": 5105,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Pulsewire Hub",
+        "summary": "Manifest V3 Design System, Color Palette, Typography & Tailwind Token Extractor",
+        "marketPriceUsd": 79,
+        "hotChannels": [
+          "SaaS Direct",
+          "LemonSqueezy",
+          "Flippa"
+        ],
+        "hotBadge": "HIGH TICKET",
+        "deployTarget": "Render / Railway / DigitalOcean Docker",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "01-Web-and-Platform-Hubs/stimapulse-app": {
+      "id": "01-Web-and-Platform-Hubs/stimapulse-app",
+      "category": "01-Web-and-Platform-Hubs",
+      "slug": "stimapulse-app",
+      "realDir": "/home/administrator/stimapulse-app",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Stimapulse App",
+        "summary": "Offline KPLC Prepaid Token Calculator, Meter Burn Countdown & Appliance Estimator",
+        "marketPriceUsd": 79,
+        "hotChannels": [
+          "SaaS Direct",
+          "LemonSqueezy",
+          "Flippa"
+        ],
+        "hotBadge": "HIGH TICKET",
+        "deployTarget": "Render / Railway / DigitalOcean Docker",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "02-Browser-Extensions-MV3/a11y-scan": {
+      "id": "02-Browser-Extensions-MV3/a11y-scan",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "a11y-scan",
+      "realDir": "/home/administrator/a11y-scan",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "A11y Scan",
+        "summary": "Manifest V3 WCAG Accessibility & Input Label Auditor",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/ascii-hex": {
+      "id": "02-Browser-Extensions-MV3/ascii-hex",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "ascii-hex",
+      "realDir": "/home/administrator/ascii-hex",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Ascii Hex",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for ascii hex workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/base64-kit": {
+      "id": "02-Browser-Extensions-MV3/base64-kit",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "base64-kit",
+      "realDir": "/home/administrator/base64-kit",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Base64 Kit",
+        "summary": "Offline Base64, URL encoding/decoding, and Web Crypto SHA-256 checksum generator.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/chmod-calc": {
+      "id": "02-Browser-Extensions-MV3/chmod-calc",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "chmod-calc",
+      "realDir": "/home/administrator/chmod-calc",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Chmod Calc",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for chmod calc workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/cidr-calc": {
+      "id": "02-Browser-Extensions-MV3/cidr-calc",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "cidr-calc",
+      "realDir": "/home/administrator/cidr-calc",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Cidr Calc",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for cidr calc workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/color-contrast": {
+      "id": "02-Browser-Extensions-MV3/color-contrast",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "color-contrast",
+      "realDir": "/home/administrator/color-contrast",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Color Contrast",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for color contrast workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/cookie-lens": {
+      "id": "02-Browser-Extensions-MV3/cookie-lens",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "cookie-lens",
+      "realDir": "/home/administrator/cookie-lens",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Cookie Lens",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for cookie lens workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/cron-lab": {
+      "id": "02-Browser-Extensions-MV3/cron-lab",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "cron-lab",
+      "realDir": "/home/administrator/cron-lab",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Cron Lab",
+        "summary": "Manifest V3 Cron Expression Builder & Schedule Simulator",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/css-grid": {
+      "id": "02-Browser-Extensions-MV3/css-grid",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "css-grid",
+      "realDir": "/home/administrator/css-grid",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Css Grid",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for css grid workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/css-tokens": {
+      "id": "02-Browser-Extensions-MV3/css-tokens",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "css-tokens",
+      "realDir": "/home/administrator/css-tokens",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Css Tokens",
+        "summary": "Manifest V3 Design System, Color Palette, Typography & Tailwind Token Extractor",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/data-query": {
+      "id": "02-Browser-Extensions-MV3/data-query",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "data-query",
+      "realDir": "/home/administrator/data-query",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Data Query",
+        "summary": "Manifest V3 JSON & CSV Query, Filter & Export Workbench",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/diff-patch": {
+      "id": "02-Browser-Extensions-MV3/diff-patch",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "diff-patch",
+      "realDir": "/home/administrator/diff-patch",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Diff Patch",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for diff patch workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/env-guard": {
+      "id": "02-Browser-Extensions-MV3/env-guard",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "env-guard",
+      "realDir": "/home/administrator/env-guard",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Env Guard",
+        "summary": "Manifest V3 Secret Leak Scanner & Cryptographic Key Generator",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/epoch-time": {
+      "id": "02-Browser-Extensions-MV3/epoch-time",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "epoch-time",
+      "realDir": "/home/administrator/epoch-time",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Epoch Time",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for epoch time workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/hash-lab": {
+      "id": "02-Browser-Extensions-MV3/hash-lab",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "hash-lab",
+      "realDir": "/home/administrator/hash-lab",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Hash Lab",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for hash lab workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/hook-forge": {
+      "id": "02-Browser-Extensions-MV3/hook-forge",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "hook-forge",
+      "realDir": "/home/administrator/hook-forge",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Hook Forge",
+        "summary": "Manifest V3 Webhook & Payload Replay Studio with HMAC signature generation",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/http-status": {
+      "id": "02-Browser-Extensions-MV3/http-status",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "http-status",
+      "realDir": "/home/administrator/http-status",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Http Status",
+        "summary": "Instant HTTP status code lookup and live response security header audit.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/json-diff": {
+      "id": "02-Browser-Extensions-MV3/json-diff",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "json-diff",
+      "realDir": "/home/administrator/json-diff",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Json Diff",
+        "summary": "Manifest V3 Deep JSON & API Payload Diff Comparator",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/jwt-craft": {
+      "id": "02-Browser-Extensions-MV3/jwt-craft",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "jwt-craft",
+      "realDir": "/home/administrator/jwt-craft",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Jwt Craft",
+        "summary": "Manifest V3 JWT Decoder, Expiry Inspector & HS256 Token Signer",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/link-guard": {
+      "id": "02-Browser-Extensions-MV3/link-guard",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "link-guard",
+      "realDir": "/home/administrator/link-guard",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Link Guard",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for link guard workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/lorem-dev": {
+      "id": "02-Browser-Extensions-MV3/lorem-dev",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "lorem-dev",
+      "realDir": "/home/administrator/lorem-dev",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Lorem Dev",
+        "summary": "Generate realistic user records, UUIDs, phone numbers, and SQL INSERT scripts.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/markdown-pad": {
+      "id": "02-Browser-Extensions-MV3/markdown-pad",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "markdown-pad",
+      "realDir": "/home/administrator/markdown-pad",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Markdown Pad",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for markdown pad workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/meta-og": {
+      "id": "02-Browser-Extensions-MV3/meta-og",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "meta-og",
+      "realDir": "/home/administrator/meta-og",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Meta Og",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for meta og workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/mime-type": {
+      "id": "02-Browser-Extensions-MV3/mime-type",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "mime-type",
+      "realDir": "/home/administrator/mime-type",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Mime Type",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for mime type workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/mock-lens": {
+      "id": "02-Browser-Extensions-MV3/mock-lens",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "mock-lens",
+      "realDir": "/home/administrator/mock-lens",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Mock Lens",
+        "summary": "Manifest V3 Live Fetch & XHR Response Mocker with Latency Simulator",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/px-rem": {
+      "id": "02-Browser-Extensions-MV3/px-rem",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "px-rem",
+      "realDir": "/home/administrator/px-rem",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Px Rem",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for px rem workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/qr-matrix": {
+      "id": "02-Browser-Extensions-MV3/qr-matrix",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "qr-matrix",
+      "realDir": "/home/administrator/qr-matrix",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Qr Matrix",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for qr matrix workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/regex-forge": {
+      "id": "02-Browser-Extensions-MV3/regex-forge",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "regex-forge",
+      "realDir": "/home/administrator/regex-forge",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Regex Forge",
+        "summary": "Manifest V3 Live Regex Tester, Capture Group Extractor & Preset Library",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/robots-txt": {
+      "id": "02-Browser-Extensions-MV3/robots-txt",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "robots-txt",
+      "realDir": "/home/administrator/robots-txt",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Robots Txt",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for robots txt workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/semver-kit": {
+      "id": "02-Browser-Extensions-MV3/semver-kit",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "semver-kit",
+      "realDir": "/home/administrator/semver-kit",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Semver Kit",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for semver kit workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/seo-pulse": {
+      "id": "02-Browser-Extensions-MV3/seo-pulse",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "seo-pulse",
+      "realDir": "/home/administrator/seo-pulse",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Seo Pulse",
+        "summary": "Manifest V3 On-Page SEO, Meta, OpenGraph & Heading Auditor",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/slug-craft": {
+      "id": "02-Browser-Extensions-MV3/slug-craft",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "slug-craft",
+      "realDir": "/home/administrator/slug-craft",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Slug Craft",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for slug craft workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/sql-format": {
+      "id": "02-Browser-Extensions-MV3/sql-format",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "sql-format",
+      "realDir": "/home/administrator/sql-format",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Sql Format",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for sql format workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/state-vault": {
+      "id": "02-Browser-Extensions-MV3/state-vault",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "state-vault",
+      "realDir": "/home/administrator/state-vault",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "State Vault",
+        "summary": "Manifest V3 Browser Storage & Cookie Snapshot Manager for QA & Developers",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/svg-opt": {
+      "id": "02-Browser-Extensions-MV3/svg-opt",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "svg-opt",
+      "realDir": "/home/administrator/svg-opt",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Svg Opt",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for svg opt workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/url-forge": {
+      "id": "02-Browser-Extensions-MV3/url-forge",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "url-forge",
+      "realDir": "/home/administrator/url-forge",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Url Forge",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for url forge workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/uuid-forge": {
+      "id": "02-Browser-Extensions-MV3/uuid-forge",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "uuid-forge",
+      "realDir": "/home/administrator/uuid-forge",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Uuid Forge",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for uuid forge workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/xml-tree": {
+      "id": "02-Browser-Extensions-MV3/xml-tree",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "xml-tree",
+      "realDir": "/home/administrator/xml-tree",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Xml Tree",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for xml tree workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "02-Browser-Extensions-MV3/yaml-lint": {
+      "id": "02-Browser-Extensions-MV3/yaml-lint",
+      "category": "02-Browser-Extensions-MV3",
+      "slug": "yaml-lint",
+      "realDir": "/home/administrator/yaml-lint",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Yaml Lint",
+        "summary": "Lightweight Manifest V3 Chrome & Brave extension utility for yaml lint workflows.",
+        "marketPriceUsd": 15,
+        "hotChannels": [
+          "Chrome Web Store",
+          "Gumroad",
+          "LemonSqueezy"
+        ],
+        "hotBadge": "FAST SELLER",
+        "deployTarget": "Chrome Web Store (.zip package)",
+        "completionPct": 95,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-actor": {
+      "id": "03-Nano-Systems-Suite/nano-actor",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-actor",
+      "realDir": "/home/administrator/nano-actor",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Actor",
+        "summary": "Zero-dependency Nano Actor backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-actor-mesh": {
+      "id": "03-Nano-Systems-Suite/nano-actor-mesh",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-actor-mesh",
+      "realDir": "/home/administrator/nano-actor-mesh",
+      "testPort": 4106,
+      "prodPort": 5106,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Actor Mesh",
+        "summary": "Zero-dependency Actor Model runtime with isolated mailboxes, ask/tell messaging, and supervision trees for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-api-monetizer": {
+      "id": "03-Nano-Systems-Suite/nano-api-monetizer",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-api-monetizer",
+      "realDir": "/home/administrator/nano-api-monetizer",
+      "testPort": 4107,
+      "prodPort": 5107,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Api Monetizer",
+        "summary": "Zero-dependency API key issuance, credit metering, and payment webhook gateway for Node.js APIs",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-audit": {
+      "id": "03-Nano-Systems-Suite/nano-audit",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-audit",
+      "realDir": "/home/administrator/nano-audit",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Audit",
+        "summary": "Zero-dependency Node.js supply-chain, package.json, and lockfile security auditor",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-auth-session": {
+      "id": "03-Nano-Systems-Suite/nano-auth-session",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-auth-session",
+      "realDir": "/home/administrator/nano-auth-session",
+      "testPort": 4108,
+      "prodPort": 5108,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Auth Session",
+        "summary": "Zero-dependency encrypted session store, HMAC cookie signer, CSRF protector, and HTTP session server",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-backend-suite": {
+      "id": "03-Nano-Systems-Suite/nano-backend-suite",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-backend-suite",
+      "realDir": "/home/administrator/nano-backend-suite",
+      "testPort": 4109,
+      "prodPort": 5109,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Backend Suite",
+        "summary": "Zero-dependency Node.js Backend Core: HTTP, JWT Auth, Rate Limiting, Connection Pooling, KV/SQLite Storage, Queues, and Schema Validation",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-bench": {
+      "id": "03-Nano-Systems-Suite/nano-bench",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-bench",
+      "realDir": "/home/administrator/nano-bench",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Bench",
+        "summary": "Zero-dependency Node.js concurrent HTTP load generator and p50/p95/p99 latency histogram CLI.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-bitcask": {
+      "id": "03-Nano-Systems-Suite/nano-bitcask",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-bitcask",
+      "realDir": "/home/administrator/nano-bitcask",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Bitcask",
+        "summary": "Zero-dependency Nano Bitcask backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-bloom": {
+      "id": "03-Nano-Systems-Suite/nano-bloom",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-bloom",
+      "realDir": "/home/administrator/nano-bloom",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Bloom",
+        "summary": "Zero-dependency Nano Bloom backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-broker": {
+      "id": "03-Nano-Systems-Suite/nano-broker",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-broker",
+      "realDir": "/home/administrator/nano-broker",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Broker",
+        "summary": "Zero-dependency Nano Broker backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-btree": {
+      "id": "03-Nano-Systems-Suite/nano-btree",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-btree",
+      "realDir": "/home/administrator/nano-btree",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Btree",
+        "summary": "Zero-dependency Nano Btree backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-budget": {
+      "id": "03-Nano-Systems-Suite/nano-budget",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-budget",
+      "realDir": "/home/administrator/nano-budget",
+      "testPort": 4110,
+      "prodPort": 5110,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Budget",
+        "summary": "Zero-dependency CLI & local web ledger for KES cashflow and burn-rate tracking",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-cache": {
+      "id": "03-Nano-Systems-Suite/nano-cache",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-cache",
+      "realDir": "/home/administrator/nano-cache",
+      "testPort": 4111,
+      "prodPort": 5111,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Cache",
+        "summary": "Zero-dependency Nano Cache backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-chaos": {
+      "id": "03-Nano-Systems-Suite/nano-chaos",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-chaos",
+      "realDir": "/home/administrator/nano-chaos",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Chaos",
+        "summary": "Zero-dependency Node.js HTTP fault-injection and resilience testing proxy",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-chaos-proxy": {
+      "id": "03-Nano-Systems-Suite/nano-chaos-proxy",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-chaos-proxy",
+      "realDir": "/home/administrator/nano-chaos-proxy",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Chaos Proxy",
+        "summary": "Zero-dependency HTTP chaos and fault-injection reverse proxy with runtime control API",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-circuit": {
+      "id": "03-Nano-Systems-Suite/nano-circuit",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-circuit",
+      "realDir": "/home/administrator/nano-circuit",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Circuit",
+        "summary": "Zero-dependency circuit breaker, timeout, and resilience reverse proxy for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-circuit-breaker": {
+      "id": "03-Nano-Systems-Suite/nano-circuit-breaker",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-circuit-breaker",
+      "realDir": "/home/administrator/nano-circuit-breaker",
+      "testPort": 4112,
+      "prodPort": 5112,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Circuit Breaker",
+        "summary": "Zero-dependency Circuit Breaker, Sliding-Window Health Tracker, Timeout, and Bulkhead Concurrency Limiter for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-cli-ui": {
+      "id": "03-Nano-Systems-Suite/nano-cli-ui",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-cli-ui",
+      "realDir": "/home/administrator/nano-cli-ui",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Cli Ui",
+        "summary": "Zero-dependency ANSI terminal tables, progress bars, spinners, and status badges for Node.js CLIs",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-config-vault": {
+      "id": "03-Nano-Systems-Suite/nano-config-vault",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-config-vault",
+      "realDir": "/home/administrator/nano-config-vault",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Config Vault",
+        "summary": "Zero-dependency AES-256-GCM encrypted secrets vault, .env exporter, and hot-reloading config server",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-core": {
+      "id": "03-Nano-Systems-Suite/nano-core",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-core",
+      "realDir": "/home/administrator/nano-core",
+      "testPort": 4113,
+      "prodPort": 5113,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Core",
+        "summary": "Unified zero-dependency Node.js runtime wiring nano-http, nano-jwt, nano-state, nano-pool, nano-saga, nano-merkle & nano-regex",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-cqrs": {
+      "id": "03-Nano-Systems-Suite/nano-cqrs",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-cqrs",
+      "realDir": "/home/administrator/nano-cqrs",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Cqrs",
+        "summary": "Zero-dependency Nano Cqrs backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-crdt": {
+      "id": "03-Nano-Systems-Suite/nano-crdt",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-crdt",
+      "realDir": "/home/administrator/nano-crdt",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Crdt",
+        "summary": "Zero-dependency Nano Crdt backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-cron": {
+      "id": "03-Nano-Systems-Suite/nano-cron",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-cron",
+      "realDir": "/home/administrator/nano-cron",
+      "testPort": 4114,
+      "prodPort": 5114,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Cron",
+        "summary": "Zero-dependency cron expression parser, task runner with retries, and live status dashboard",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-cron-runner": {
+      "id": "03-Nano-Systems-Suite/nano-cron-runner",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-cron-runner",
+      "realDir": "/home/administrator/nano-cron-runner",
+      "testPort": 4115,
+      "prodPort": 5115,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Cron Runner",
+        "summary": "Zero-dependency cron job daemon with overlap locks, retry backoff, and HTTP admin API",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-cron-scheduler": {
+      "id": "03-Nano-Systems-Suite/nano-cron-scheduler",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-cron-scheduler",
+      "realDir": "/home/administrator/nano-cron-scheduler",
+      "testPort": 4116,
+      "prodPort": 5116,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Cron Scheduler",
+        "summary": "Zero-dependency 5-field and 6-field Cron parser, next-run calculator, and async task scheduler for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-crypto-kit": {
+      "id": "03-Nano-Systems-Suite/nano-crypto-kit",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-crypto-kit",
+      "realDir": "/home/administrator/nano-crypto-kit",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Crypto Kit",
+        "summary": "Zero-dependency Node.js AES-256-GCM, PBKDF2, and TOTP 2FA Toolkit",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-dag": {
+      "id": "03-Nano-Systems-Suite/nano-dag",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-dag",
+      "realDir": "/home/administrator/nano-dag",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Dag",
+        "summary": "Zero-dependency Nano Dag backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-db": {
+      "id": "03-Nano-Systems-Suite/nano-db",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-db",
+      "realDir": "/home/administrator/nano-db",
+      "testPort": 4117,
+      "prodPort": 5117,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Db",
+        "summary": "Zero-dependency Node.js Embedded Document Database with WAL Persistence, Secondary Indexes & Live Web Studio",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-dns-mock": {
+      "id": "03-Nano-Systems-Suite/nano-dns-mock",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-dns-mock",
+      "realDir": "/home/administrator/nano-dns-mock",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Dns Mock",
+        "summary": "Zero-dependency RFC 1035 UDP/TCP mock DNS server and binary DNS packet encoder/decoder with HTTP control API",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-dns-server": {
+      "id": "03-Nano-Systems-Suite/nano-dns-server",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-dns-server",
+      "realDir": "/home/administrator/nano-dns-server",
+      "testPort": 4118,
+      "prodPort": 5118,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Dns Server",
+        "summary": "Zero-dependency RFC 1035 binary DNS packet codec and authoritative + caching forwarding UDP server for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-docs": {
+      "id": "03-Nano-Systems-Suite/nano-docs",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-docs",
+      "realDir": "/home/administrator/nano-docs",
+      "testPort": 4119,
+      "prodPort": 5119,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Docs",
+        "summary": "Zero-dependency Node.js Static Markdown Documentation Site Generator & Live Preview Server",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-env": {
+      "id": "03-Nano-Systems-Suite/nano-env",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-env",
+      "realDir": "/home/administrator/nano-env",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Env",
+        "summary": "Zero-dependency AES-256-GCM .env vault, schema validator, and secret-redacting runner",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-env-sync": {
+      "id": "03-Nano-Systems-Suite/nano-env-sync",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-env-sync",
+      "realDir": "/home/administrator/nano-env-sync",
+      "testPort": 4120,
+      "prodPort": 5120,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Env Sync",
+        "summary": "Zero-dependency Node.js .env Secret Leak Scanner, AES-256-GCM Vault & Diff Dashboard",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-env-vault": {
+      "id": "03-Nano-Systems-Suite/nano-env-vault",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-env-vault",
+      "realDir": "/home/administrator/nano-env-vault",
+      "testPort": 4121,
+      "prodPort": 5121,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Env Vault",
+        "summary": "Zero-dependency AES-256-GCM encrypted secrets manager, process env injector, and HTTP vault server",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-event-bus": {
+      "id": "03-Nano-Systems-Suite/nano-event-bus",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-event-bus",
+      "realDir": "/home/administrator/nano-event-bus",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Event Bus",
+        "summary": "Zero-dependency wildcard pub/sub event broker with ring-buffer replay and SSE streaming",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-fabric": {
+      "id": "03-Nano-Systems-Suite/nano-fabric",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-fabric",
+      "realDir": "/home/administrator/nano-fabric",
+      "testPort": 4122,
+      "prodPort": 5122,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Fabric",
+        "summary": "Zero-dependency self-healing distributed fabric combining SWIM gossip service discovery, Layer-7 load balancing, and Raft-replicated KV storage",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-feature-flags": {
+      "id": "03-Nano-Systems-Suite/nano-feature-flags",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-feature-flags",
+      "realDir": "/home/administrator/nano-feature-flags",
+      "testPort": 4123,
+      "prodPort": 5123,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Feature Flags",
+        "summary": "Zero-dependency feature flag server with deterministic percentage rollouts, targeting rules, SSE updates, and atomic disk persistence",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-git-pulse": {
+      "id": "03-Nano-Systems-Suite/nano-git-pulse",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-git-pulse",
+      "realDir": "/home/administrator/nano-git-pulse",
+      "testPort": 4124,
+      "prodPort": 5124,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Git Pulse",
+        "summary": "Zero-dependency Node.js Multi-Repo Git Auditor, Commit Velocity Tracker & Web Dashboard",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-gossip": {
+      "id": "03-Nano-Systems-Suite/nano-gossip",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-gossip",
+      "realDir": "/home/administrator/nano-gossip",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Gossip",
+        "summary": "Zero-dependency Nano Gossip backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-gossip-cluster": {
+      "id": "03-Nano-Systems-Suite/nano-gossip-cluster",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-gossip-cluster",
+      "realDir": "/home/administrator/nano-gossip-cluster",
+      "testPort": 4125,
+      "prodPort": 5125,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Gossip Cluster",
+        "summary": "Zero-dependency SWIM-inspired epidemic gossip membership protocol and UDP failure detector for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-graph": {
+      "id": "03-Nano-Systems-Suite/nano-graph",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-graph",
+      "realDir": "/home/administrator/nano-graph",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Graph",
+        "summary": "Zero-dependency Nano Graph backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-graph-db": {
+      "id": "03-Nano-Systems-Suite/nano-graph-db",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-graph-db",
+      "realDir": "/home/administrator/nano-graph-db",
+      "testPort": 4126,
+      "prodPort": 5126,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Graph Db",
+        "summary": "Zero-dependency in-memory property graph database, shortest-path traversal engine, and HTTP query server",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-hashring": {
+      "id": "03-Nano-Systems-Suite/nano-hashring",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-hashring",
+      "realDir": "/home/administrator/nano-hashring",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Hashring",
+        "summary": "Zero-dependency Nano Hashring backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-health-dashboard": {
+      "id": "03-Nano-Systems-Suite/nano-health-dashboard",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-health-dashboard",
+      "realDir": "/home/administrator/nano-health-dashboard",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Health Dashboard",
+        "summary": "Zero-dependency fleet health aggregator and live HTML/JSON status dashboard for nano-* microservices",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-http": {
+      "id": "03-Nano-Systems-Suite/nano-http",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-http",
+      "realDir": "/home/administrator/nano-http",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Http",
+        "summary": "Zero-dependency http implementation in pure Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-http-router": {
+      "id": "03-Nano-Systems-Suite/nano-http-router",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-http-router",
+      "realDir": "/home/administrator/nano-http-router",
+      "testPort": 4127,
+      "prodPort": 5127,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Http Router",
+        "summary": "Zero-dependency Radix-Tree HTTP router, composable middleware pipeline, and node:http server wrapper",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-job-queue": {
+      "id": "03-Nano-Systems-Suite/nano-job-queue",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-job-queue",
+      "realDir": "/home/administrator/nano-job-queue",
+      "testPort": 4128,
+      "prodPort": 5128,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Job Queue",
+        "summary": "Zero-dependency persistent background job queue with delayed execution, worker concurrency, retries, DLQ, and HTTP API",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-jwt": {
+      "id": "03-Nano-Systems-Suite/nano-jwt",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-jwt",
+      "realDir": "/home/administrator/nano-jwt",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Jwt",
+        "summary": "Zero-dependency RFC 7519 JWT signer, verifier, and HTTP token introspection service",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-kv": {
+      "id": "03-Nano-Systems-Suite/nano-kv",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-kv",
+      "realDir": "/home/administrator/nano-kv",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Kv",
+        "summary": "Zero-dependency Nano Kv backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-kv-cache": {
+      "id": "03-Nano-Systems-Suite/nano-kv-cache",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-kv-cache",
+      "realDir": "/home/administrator/nano-kv-cache",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Kv Cache",
+        "summary": "Zero-dependency in-memory LRU + TTL key-value store with atomic counters, snapshots, and HTTP API",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-kv-cluster": {
+      "id": "03-Nano-Systems-Suite/nano-kv-cluster",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-kv-cluster",
+      "realDir": "/home/administrator/nano-kv-cluster",
+      "testPort": 4129,
+      "prodPort": 5129,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Kv Cluster",
+        "summary": "Zero-dependency distributed Raft-replicated Key-Value cluster over HTTP with durable WAL persistence",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-lb": {
+      "id": "03-Nano-Systems-Suite/nano-lb",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-lb",
+      "realDir": "/home/administrator/nano-lb",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Lb",
+        "summary": "Zero-dependency L7 HTTP reverse-proxy load balancer with round-robin, least-connections, and active health checks",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-ledger": {
+      "id": "03-Nano-Systems-Suite/nano-ledger",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-ledger",
+      "realDir": "/home/administrator/nano-ledger",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Ledger",
+        "summary": "Zero-dependency Nano Ledger backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-limiter": {
+      "id": "03-Nano-Systems-Suite/nano-limiter",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-limiter",
+      "realDir": "/home/administrator/nano-limiter",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Limiter",
+        "summary": "Zero-dependency Nano Limiter backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-llm-router": {
+      "id": "03-Nano-Systems-Suite/nano-llm-router",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-llm-router",
+      "realDir": "/home/administrator/nano-llm-router",
+      "testPort": 4130,
+      "prodPort": 5130,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Llm Router",
+        "summary": "Zero-dependency latency-aware multi-model AI router with automatic failover",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-load": {
+      "id": "03-Nano-Systems-Suite/nano-load",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-load",
+      "realDir": "/home/administrator/nano-load",
+      "testPort": 4131,
+      "prodPort": 5131,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Load",
+        "summary": "Zero-dependency Node.js HTTP API Load Tester & Live Benchmark Dashboard",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-load-balancer": {
+      "id": "03-Nano-Systems-Suite/nano-load-balancer",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-load-balancer",
+      "realDir": "/home/administrator/nano-load-balancer",
+      "testPort": 4132,
+      "prodPort": 5132,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Load Balancer",
+        "summary": "Zero-dependency Layer-7 HTTP Reverse Proxy and Load Balancer with active health checks, failover retries, and multiple routing strategies",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-lock": {
+      "id": "03-Nano-Systems-Suite/nano-lock",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-lock",
+      "realDir": "/home/administrator/nano-lock",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Lock",
+        "summary": "Zero-dependency Nano Lock backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-log-shipper": {
+      "id": "03-Nano-Systems-Suite/nano-log-shipper",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-log-shipper",
+      "realDir": "/home/administrator/nano-log-shipper",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Log Shipper",
+        "summary": "Zero-dependency real-time log file tailer with byte-offset checkpointing, batching, and HTTP forwarding",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-log-tailer": {
+      "id": "03-Nano-Systems-Suite/nano-log-tailer",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-log-tailer",
+      "realDir": "/home/administrator/nano-log-tailer",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Log Tailer",
+        "summary": "Zero-dependency real-time log file tailer, structured parser, and SSE web console",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-lsm": {
+      "id": "03-Nano-Systems-Suite/nano-lsm",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-lsm",
+      "realDir": "/home/administrator/nano-lsm",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Lsm",
+        "summary": "Zero-dependency Nano Lsm backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-lsm-tree": {
+      "id": "03-Nano-Systems-Suite/nano-lsm-tree",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-lsm-tree",
+      "realDir": "/home/administrator/nano-lsm-tree",
+      "testPort": 4133,
+      "prodPort": 5133,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Lsm Tree",
+        "summary": "Zero-dependency Log-Structured Merge-Tree (LSM) storage engine with MemTable, Bloom filters, sparse-indexed SSTables, and compaction",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-merkle": {
+      "id": "03-Nano-Systems-Suite/nano-merkle",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-merkle",
+      "realDir": "/home/administrator/nano-merkle",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Merkle",
+        "summary": "Zero-dependency merkle implementation in pure Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-migrations": {
+      "id": "03-Nano-Systems-Suite/nano-migrations",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-migrations",
+      "realDir": "/home/administrator/nano-migrations",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Migrations",
+        "summary": "Zero-dependency schema & data migration runner with SHA-256 checksum verification and rollback support",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-mock-api": {
+      "id": "03-Nano-Systems-Suite/nano-mock-api",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-mock-api",
+      "realDir": "/home/administrator/nano-mock-api",
+      "testPort": 4134,
+      "prodPort": 5134,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Mock Api",
+        "summary": "Zero-dependency Node.js Instant JSON REST API Mock Server with Persistence, Filtering & Live Web Inspector",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-ops-cli": {
+      "id": "03-Nano-Systems-Suite/nano-ops-cli",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-ops-cli",
+      "realDir": "/home/administrator/nano-ops-cli",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Ops Cli",
+        "summary": "Unified zero-dependency Node.js DevSecOps CLI combining static security auditing, network recon, HTTP load benchmarking, and live telemetry.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-pool": {
+      "id": "03-Nano-Systems-Suite/nano-pool",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-pool",
+      "realDir": "/home/administrator/nano-pool",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Pool",
+        "summary": "Zero-dependency pool implementation in pure Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-portal": {
+      "id": "03-Nano-Systems-Suite/nano-portal",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-portal",
+      "realDir": "/home/administrator/nano-portal",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Portal",
+        "summary": "Zero-dependency Nano Portal backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-proxy": {
+      "id": "03-Nano-Systems-Suite/nano-proxy",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-proxy",
+      "realDir": "/home/administrator/nano-proxy",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Proxy",
+        "summary": "Zero-dependency Nano Proxy backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-pub-sub": {
+      "id": "03-Nano-Systems-Suite/nano-pub-sub",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-pub-sub",
+      "realDir": "/home/administrator/nano-pub-sub",
+      "testPort": 4135,
+      "prodPort": 5135,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Pub Sub",
+        "summary": "Zero-dependency pub/sub event broker with wildcard topics, retained messages, HTTP/SSE, and TCP line protocol",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-pulse-monitor": {
+      "id": "03-Nano-Systems-Suite/nano-pulse-monitor",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-pulse-monitor",
+      "realDir": "/home/administrator/nano-pulse-monitor",
+      "testPort": 4136,
+      "prodPort": 5136,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Pulse Monitor",
+        "summary": "Real-time zero-dependency system telemetry and HTTP endpoint monitor",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-queue": {
+      "id": "03-Nano-Systems-Suite/nano-queue",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-queue",
+      "realDir": "/home/administrator/nano-queue",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Queue",
+        "summary": "Zero-dependency persistent disk-backed job queue with delayed execution, retries, and HTTP API",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-raft": {
+      "id": "03-Nano-Systems-Suite/nano-raft",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-raft",
+      "realDir": "/home/administrator/nano-raft",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Raft",
+        "summary": "Zero-dependency Nano Raft backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-raft-lite": {
+      "id": "03-Nano-Systems-Suite/nano-raft-lite",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-raft-lite",
+      "realDir": "/home/administrator/nano-raft-lite",
+      "testPort": 4137,
+      "prodPort": 5137,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Raft Lite",
+        "summary": "Zero-dependency Raft consensus state machine and deterministic cluster simulator for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-rate-limit": {
+      "id": "03-Nano-Systems-Suite/nano-rate-limit",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-rate-limit",
+      "realDir": "/home/administrator/nano-rate-limit",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Rate Limit",
+        "summary": "Zero-dependency token-bucket and sliding-window rate limiter library and HTTP reverse proxy gateway",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-rate-limiter": {
+      "id": "03-Nano-Systems-Suite/nano-rate-limiter",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-rate-limiter",
+      "realDir": "/home/administrator/nano-rate-limiter",
+      "testPort": 4138,
+      "prodPort": 5138,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Rate Limiter",
+        "summary": "Zero-dependency Token Bucket, Sliding Window Counter, and GCRA rate limiters with HTTP middleware for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-rate-proxy": {
+      "id": "03-Nano-Systems-Suite/nano-rate-proxy",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-rate-proxy",
+      "realDir": "/home/administrator/nano-rate-proxy",
+      "testPort": 4139,
+      "prodPort": 5139,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Rate Proxy",
+        "summary": "Zero-dependency HTTP reverse proxy with sliding-window rate limiting and circuit breaking",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-recon": {
+      "id": "03-Nano-Systems-Suite/nano-recon",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-recon",
+      "realDir": "/home/administrator/nano-recon",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Recon",
+        "summary": "Zero-dependency Node.js concurrent TCP port scanner, TLS certificate inspector, DNS auditor, and HTTP security grader.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-regex": {
+      "id": "03-Nano-Systems-Suite/nano-regex",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-regex",
+      "realDir": "/home/administrator/nano-regex",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Regex",
+        "summary": "Zero-dependency regex implementation in pure Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-resp-server": {
+      "id": "03-Nano-Systems-Suite/nano-resp-server",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-resp-server",
+      "realDir": "/home/administrator/nano-resp-server",
+      "testPort": 4140,
+      "prodPort": 5140,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Resp Server",
+        "summary": "Zero-dependency Redis-compatible RESP2 TCP server, streaming protocol parser, and client for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-rest-api-kit": {
+      "id": "03-Nano-Systems-Suite/nano-rest-api-kit",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-rest-api-kit",
+      "realDir": "/home/administrator/nano-rest-api-kit",
+      "testPort": 4141,
+      "prodPort": 5141,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Rest Api Kit",
+        "summary": "Zero-dependency Node.js REST API Starter Kit with HMAC-SHA256 Auth, Rate Limiting & Schema Validation",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-router": {
+      "id": "03-Nano-Systems-Suite/nano-router",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-router",
+      "realDir": "/home/administrator/nano-router",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Router",
+        "summary": "Zero-dependency HTTP router, :param matcher, and composable middleware framework for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-saga": {
+      "id": "03-Nano-Systems-Suite/nano-saga",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-saga",
+      "realDir": "/home/administrator/nano-saga",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Saga",
+        "summary": "Zero-dependency saga implementation in pure Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-search": {
+      "id": "03-Nano-Systems-Suite/nano-search",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-search",
+      "realDir": "/home/administrator/nano-search",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Search",
+        "summary": "Zero-dependency Nano Search backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-shield": {
+      "id": "03-Nano-Systems-Suite/nano-shield",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-shield",
+      "realDir": "/home/administrator/nano-shield",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Shield",
+        "summary": "Zero-dependency Node.js security middleware, SSRF/prototype-pollution guard, and static vulnerability scanner.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-sql": {
+      "id": "03-Nano-Systems-Suite/nano-sql",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-sql",
+      "realDir": "/home/administrator/nano-sql",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Sql",
+        "summary": "Zero-dependency Nano Sql backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-sqlite-orm": {
+      "id": "03-Nano-Systems-Suite/nano-sqlite-orm",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-sqlite-orm",
+      "realDir": "/home/administrator/nano-sqlite-orm",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Sqlite Orm",
+        "summary": "Zero-dependency ORM and schema repository layer built on Node.js native node:sqlite",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-state": {
+      "id": "03-Nano-Systems-Suite/nano-state",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-state",
+      "realDir": "/home/administrator/nano-state",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano State",
+        "summary": "Zero-dependency state implementation in pure Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-stream": {
+      "id": "03-Nano-Systems-Suite/nano-stream",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-stream",
+      "realDir": "/home/administrator/nano-stream",
+      "testPort": 4142,
+      "prodPort": 5142,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Stream",
+        "summary": "Zero-dependency Nano Stream backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-stream-etl": {
+      "id": "03-Nano-Systems-Suite/nano-stream-etl",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-stream-etl",
+      "realDir": "/home/administrator/nano-stream-etl",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Stream Etl",
+        "summary": "Zero-dependency streaming CSV/NDJSON/JSON ETL pipeline and transform engine for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-suite": {
+      "id": "03-Nano-Systems-Suite/nano-suite",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-suite",
+      "realDir": "/home/administrator/nano-suite",
+      "testPort": 4143,
+      "prodPort": 5143,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Suite",
+        "summary": "Zero-dependency unified process orchestrator and fleet health dashboard for the nano-* ecosystem",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-suite-docs": {
+      "id": "03-Nano-Systems-Suite/nano-suite-docs",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-suite-docs",
+      "realDir": "/home/administrator/nano-suite-docs",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Suite Docs",
+        "summary": "Zero-dependency Nano Suite Docs backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-sys-audit": {
+      "id": "03-Nano-Systems-Suite/nano-sys-audit",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-sys-audit",
+      "realDir": "/home/administrator/nano-sys-audit",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Sys Audit",
+        "summary": "Zero-dependency Nano Sys Audit backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-tls-proxy": {
+      "id": "03-Nano-Systems-Suite/nano-tls-proxy",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-tls-proxy",
+      "realDir": "/home/administrator/nano-tls-proxy",
+      "testPort": 4144,
+      "prodPort": 5144,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Tls Proxy",
+        "summary": "Zero-dependency SNI-inspecting TCP/TLS passthrough proxy and stream router for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-trace-otel": {
+      "id": "03-Nano-Systems-Suite/nano-trace-otel",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-trace-otel",
+      "realDir": "/home/administrator/nano-trace-otel",
+      "testPort": 4145,
+      "prodPort": 5145,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Trace Otel",
+        "summary": "Zero-dependency W3C Trace Context distributed tracing engine, AsyncLocalStorage context propagator, and ASCII waterfall visualizer for Node.js",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-trie": {
+      "id": "03-Nano-Systems-Suite/nano-trie",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-trie",
+      "realDir": "/home/administrator/nano-trie",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Trie",
+        "summary": "Zero-dependency Nano Trie backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-ttl-cache": {
+      "id": "03-Nano-Systems-Suite/nano-ttl-cache",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-ttl-cache",
+      "realDir": "/home/administrator/nano-ttl-cache",
+      "testPort": 4146,
+      "prodPort": 5146,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Ttl Cache",
+        "summary": "Zero-dependency in-memory TTL cache server with LRU eviction, atomic counters, HTTP & TCP protocols, and disk snapshots",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-tunnel": {
+      "id": "03-Nano-Systems-Suite/nano-tunnel",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-tunnel",
+      "realDir": "/home/administrator/nano-tunnel",
+      "testPort": 4147,
+      "prodPort": 5147,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Tunnel",
+        "summary": "Zero-dependency HTTP reverse proxy, path router, rate limiter, and live traffic inspector",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-uptime": {
+      "id": "03-Nano-Systems-Suite/nano-uptime",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-uptime",
+      "realDir": "/home/administrator/nano-uptime",
+      "testPort": 4148,
+      "prodPort": 5148,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Uptime",
+        "summary": "Zero-dependency HTTP & TLS health monitor with p50/p95 latency tracking and live status dashboard",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-uptime-probe": {
+      "id": "03-Nano-Systems-Suite/nano-uptime-probe",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-uptime-probe",
+      "realDir": "/home/administrator/nano-uptime-probe",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Uptime Probe",
+        "summary": "Zero-dependency synthetic HTTP uptime, TLS expiry, and SLA probe monitor",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-vm": {
+      "id": "03-Nano-Systems-Suite/nano-vm",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-vm",
+      "realDir": "/home/administrator/nano-vm",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Vm",
+        "summary": "Zero-dependency Nano Vm backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-wal": {
+      "id": "03-Nano-Systems-Suite/nano-wal",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-wal",
+      "realDir": "/home/administrator/nano-wal",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Wal",
+        "summary": "Zero-dependency Nano Wal backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-wal-db": {
+      "id": "03-Nano-Systems-Suite/nano-wal-db",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-wal-db",
+      "realDir": "/home/administrator/nano-wal-db",
+      "testPort": 4149,
+      "prodPort": 5149,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Wal Db",
+        "summary": "Zero-dependency append-only Write-Ahead Log key-value store with CRC32 integrity, crash recovery, and log compaction",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-webhook": {
+      "id": "03-Nano-Systems-Suite/nano-webhook",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-webhook",
+      "realDir": "/home/administrator/nano-webhook",
+      "testPort": 4150,
+      "prodPort": 5150,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Webhook",
+        "summary": "Zero-dependency webhook capture server, HMAC signature verifier, and local HTTP replayer",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-webhook-relay": {
+      "id": "03-Nano-Systems-Suite/nano-webhook-relay",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-webhook-relay",
+      "realDir": "/home/administrator/nano-webhook-relay",
+      "testPort": 4151,
+      "prodPort": 5151,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Webhook Relay",
+        "summary": "Zero-dependency outbound webhook relay with HMAC-SHA256 signatures, exponential retry backoff, delivery logs, and dead-letter replay",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-webhook-worker": {
+      "id": "03-Nano-Systems-Suite/nano-webhook-worker",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-webhook-worker",
+      "realDir": "/home/administrator/nano-webhook-worker",
+      "testPort": 4152,
+      "prodPort": 5152,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Webhook Worker",
+        "summary": "Zero-dependency Nano Webhook Worker backend primitive engineered for high-throughput Node.js microservices.",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-worker-pool": {
+      "id": "03-Nano-Systems-Suite/nano-worker-pool",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-worker-pool",
+      "realDir": "/home/administrator/nano-worker-pool",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Worker Pool",
+        "summary": "Zero-dependency multi-threaded worker_threads pool with bounded queue, timeouts, and HTTP runner",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-ws": {
+      "id": "03-Nano-Systems-Suite/nano-ws",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-ws",
+      "realDir": "/home/administrator/nano-ws",
+      "testPort": 4153,
+      "prodPort": 5153,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Ws",
+        "summary": "Zero-dependency RFC 6455 WebSocket Server, Pub/Sub Topic Broker & Live Chat UI",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "03-Nano-Systems-Suite/nano-ws-hub": {
+      "id": "03-Nano-Systems-Suite/nano-ws-hub",
+      "category": "03-Nano-Systems-Suite",
+      "slug": "nano-ws-hub",
+      "realDir": "/home/administrator/nano-ws-hub",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nano Ws Hub",
+        "summary": "Zero-dependency RFC 6455 WebSocket server and room pub/sub hub with HTTP broadcast API",
+        "marketPriceUsd": 39,
+        "hotChannels": [
+          "RapidAPI",
+          "Gumroad",
+          "npm Private"
+        ],
+        "hotBadge": "DEV FAVORITE",
+        "deployTarget": "Docker / npm Registry / API Gateway",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/android-dev-bridge": {
+      "id": "04-DevTools-and-CLI/android-dev-bridge",
+      "category": "04-DevTools-and-CLI",
+      "slug": "android-dev-bridge",
+      "realDir": "/home/administrator/android-dev-bridge",
+      "testPort": 4154,
+      "prodPort": 5154,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Android Dev Bridge",
+        "summary": "Zero-dependency Android boot image, fastboot staging, and AVB metadata toolkit",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/contextpack-vscode": {
+      "id": "04-DevTools-and-CLI/contextpack-vscode",
+      "category": "04-DevTools-and-CLI",
+      "slug": "contextpack-vscode",
+      "realDir": "/home/administrator/contextpack-vscode",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Contextpack Vscode",
+        "summary": "Pack files and folders into token-counted Markdown or XML prompts for LLMs with 1-click secret redaction.",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/deriv-bot": {
+      "id": "04-DevTools-and-CLI/deriv-bot",
+      "category": "04-DevTools-and-CLI",
+      "slug": "deriv-bot",
+      "realDir": "/home/administrator/deriv-bot",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Deriv Bot",
+        "summary": "Developer CLI & automation toolkit (Deriv Bot) for rapid local diagnostics and builds.",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/dom-sentinel": {
+      "id": "04-DevTools-and-CLI/dom-sentinel",
+      "category": "04-DevTools-and-CLI",
+      "slug": "dom-sentinel",
+      "realDir": "/home/administrator/dom-sentinel",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Dom Sentinel",
+        "summary": "Real-time DOM price, stock, and element change monitor with visual picker and webhook alerts",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/envguard-vscode": {
+      "id": "04-DevTools-and-CLI/envguard-vscode",
+      "category": "04-DevTools-and-CLI",
+      "slug": "envguard-vscode",
+      "realDir": "/home/administrator/envguard-vscode",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Envguard Vscode",
+        "summary": "Real-time .env linting, screen-share secret masking, .env.example sync, and pre-commit secret leak protection.",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/envshield": {
+      "id": "04-DevTools-and-CLI/envshield",
+      "category": "04-DevTools-and-CLI",
+      "slug": "envshield",
+      "realDir": "/home/administrator/envshield",
+      "testPort": 4155,
+      "prodPort": 5155,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Envshield",
+        "summary": "Zero-dependency .env auditor, template generator, and secret leak scanner",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/gologerke-lgtm": {
+      "id": "04-DevTools-and-CLI/gologerke-lgtm",
+      "category": "04-DevTools-and-CLI",
+      "slug": "gologerke-lgtm",
+      "realDir": "/home/administrator/gologerke-lgtm",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Gologerke Lgtm",
+        "summary": "Developer CLI & automation toolkit (Gologerke Lgtm) for rapid local diagnostics and builds.",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/nairobi-nfs": {
+      "id": "04-DevTools-and-CLI/nairobi-nfs",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nairobi-nfs",
+      "realDir": "/home/administrator/nairobi-nfs",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nairobi Nfs",
+        "summary": "Developer CLI & automation toolkit (Nairobi Nfs) for rapid local diagnostics and builds.",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/nanobench": {
+      "id": "04-DevTools-and-CLI/nanobench",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanobench",
+      "realDir": "/home/administrator/nanobench",
+      "testPort": 4156,
+      "prodPort": 5156,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanobench",
+        "summary": "Zero-dependency Node.js statistical micro-benchmark runner and heap memory profiler",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nanocron": {
+      "id": "04-DevTools-and-CLI/nanocron",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanocron",
+      "realDir": "/home/administrator/nanocron",
+      "testPort": 4157,
+      "prodPort": 5157,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanocron",
+        "summary": "Zero-dependency Node.js 5-field cron scheduler and exponential-backoff retry daemon",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nanodocs": {
+      "id": "04-DevTools-and-CLI/nanodocs",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanodocs",
+      "realDir": "/home/administrator/nanodocs",
+      "testPort": 4158,
+      "prodPort": 5158,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanodocs",
+        "summary": "Zero-dependency Node.js Markdown static site and documentation generator",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nanogate": {
+      "id": "04-DevTools-and-CLI/nanogate",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanogate",
+      "realDir": "/home/administrator/nanogate",
+      "testPort": 4159,
+      "prodPort": 5159,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanogate",
+        "summary": "Zero-dependency Node.js API Gateway, Token-Bucket Rate Limiter, and HMAC Webhook Verifier",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nanokv": {
+      "id": "04-DevTools-and-CLI/nanokv",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanokv",
+      "realDir": "/home/administrator/nanokv",
+      "testPort": 4160,
+      "prodPort": 5160,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanokv",
+        "summary": "Zero-dependency persistent Node.js key-value and TTL cache engine with AOF compaction",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nanolog": {
+      "id": "04-DevTools-and-CLI/nanolog",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanolog",
+      "realDir": "/home/administrator/nanolog",
+      "testPort": 4161,
+      "prodPort": 5161,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanolog",
+        "summary": "Zero-dependency Node.js structured JSON log tailer, error-rate tracker, and webhook alert watcher",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nanopulse": {
+      "id": "04-DevTools-and-CLI/nanopulse",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanopulse",
+      "realDir": "/home/administrator/nanopulse",
+      "testPort": 4162,
+      "prodPort": 5162,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanopulse",
+        "summary": "Zero-dependency Node.js HTTP/TCP uptime monitor, latency percentile tracker, and outage alerter",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nanoqueue": {
+      "id": "04-DevTools-and-CLI/nanoqueue",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanoqueue",
+      "realDir": "/home/administrator/nanoqueue",
+      "testPort": 4163,
+      "prodPort": 5163,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanoqueue",
+        "summary": "Zero-dependency persistent Node.js priority job queue, worker pool, and dead-letter queue",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nanoschema": {
+      "id": "04-DevTools-and-CLI/nanoschema",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanoschema",
+      "realDir": "/home/administrator/nanoschema",
+      "testPort": 4164,
+      "prodPort": 5164,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanoschema",
+        "summary": "Zero-dependency Node.js runtime schema validator, type coercer, and JSON Schema exporter",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nanosqlite-api": {
+      "id": "04-DevTools-and-CLI/nanosqlite-api",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nanosqlite-api",
+      "realDir": "/home/administrator/nanosqlite-api",
+      "testPort": 4165,
+      "prodPort": 5165,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nanosqlite Api",
+        "summary": "Zero-dependency Node.js + node:sqlite REST API starter kit with migrations, JWT auth, and CRUD",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/nexus-agent-core": {
+      "id": "04-DevTools-and-CLI/nexus-agent-core",
+      "category": "04-DevTools-and-CLI",
+      "slug": "nexus-agent-core",
+      "realDir": "/home/administrator/nexus-agent-core",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Nexus Agent Core",
+        "summary": "Developer CLI & automation toolkit (Nexus Agent Core) for rapid local diagnostics and builds.",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/node-ops-suite": {
+      "id": "04-DevTools-and-CLI/node-ops-suite",
+      "category": "04-DevTools-and-CLI",
+      "slug": "node-ops-suite",
+      "realDir": "/home/administrator/node-ops-suite",
+      "testPort": 4166,
+      "prodPort": 5166,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Node Ops Suite",
+        "summary": "Zero-dependency Node.js Production Operations, Telemetry, Security Audit, and Webhook Relay Toolkit",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 92,
+        "marketStatus": "ready"
+      }
+    },
+    "04-DevTools-and-CLI/pulsewire-inspector": {
+      "id": "04-DevTools-and-CLI/pulsewire-inspector",
+      "category": "04-DevTools-and-CLI",
+      "slug": "pulsewire-inspector",
+      "realDir": "/home/administrator/pulsewire-inspector",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Pulsewire Inspector",
+        "summary": "Real-time API, SSE, and WebSocket Stream Inspector for Chromium browsers",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/tab-pulse": {
+      "id": "04-DevTools-and-CLI/tab-pulse",
+      "category": "04-DevTools-and-CLI",
+      "slug": "tab-pulse",
+      "realDir": "/home/administrator/tab-pulse",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Tab Pulse",
+        "summary": "Real-time RAM monitor, idle tab auto-hibernator, and 1-click workspace saver for Chromium browsers",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 80,
+        "marketStatus": "ongoing"
+      }
+    },
+    "04-DevTools-and-CLI/whitehat-auditor": {
+      "id": "04-DevTools-and-CLI/whitehat-auditor",
+      "category": "04-DevTools-and-CLI",
+      "slug": "whitehat-auditor",
+      "realDir": "/home/administrator/whitehat-auditor",
+      "testPort": null,
+      "prodPort": null,
+      "healthPath": "/health",
+      "lastTestStatus": "untested",
+      "lastTestedAt": null,
+      "envVars": {
+        "test": {},
+        "prod": {}
+      },
+      "catalog": {
+        "title": "Whitehat Auditor",
+        "summary": "Developer CLI & automation toolkit (Whitehat Auditor) for rapid local diagnostics and builds.",
+        "marketPriceUsd": 24,
+        "hotChannels": [
+          "Gumroad",
+          "LemonSqueezy",
+          "GitHub Sponsors"
+        ],
+        "hotBadge": "TRENDING",
+        "deployTarget": "npm CLI / GitHub Releases",
+        "completionPct": 65,
+        "marketStatus": "ongoing"
+      }
+    }
+  },
+  "sales": []
+}

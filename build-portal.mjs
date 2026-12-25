@@ -121,4 +121,4 @@ const html = `<!doctype html>
 </html>`;
 
 fs.writeFileSync('public/index.html', html);
-console.log('Generated 21-Product Master Catalog + HMAC License Key UI');
+console.log('Generated 41-Product Master Catalog + HMAC License Key UI');

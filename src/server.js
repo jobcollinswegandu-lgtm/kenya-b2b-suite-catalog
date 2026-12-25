@@ -219,6 +219,226 @@ const PRODUCTS = [
     category: 'CLEARING, FORWARDING & MOMBASA PORT LOGISTICS ERP',
     priceKes: 'KES 50,000 (Self-Hosted) / KES 9,000/mo',
     summary: "KRA iCMS IDF & Customs Entry tracker, KPA port storage demurrage countdowns, shipping-line Delivery Order (DO) fees, and client agency fee invoices."
+  },
+  {
+    slug: 'labmedics-ke',
+    name: 'LabMedics KE',
+    port: 6500,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'labmedics-ke'),
+    archive: 'labmedics-ke-v1.0.0.tar.gz',
+    category: 'DIAGNOSTIC LAB & PATHOLOGY ERP',
+    priceKes: 'KES 38,000 (Self-Hosted) / KES 6,500/mo',
+    summary: "KMPDC lab test orders, reagent stock tracking, SHA/insurance claims, and SMS result codes."
+  },
+  {
+    slug: 'opticare-ke',
+    name: 'OptiCare KE',
+    port: 6600,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'opticare-ke'),
+    archive: 'opticare-ke-v1.0.0.tar.gz',
+    category: 'OPTICAL & DENTAL CLINIC ERP',
+    priceKes: 'KES 35,000 (Self-Hosted) / KES 6,000/mo',
+    summary: "Frame/lens stock, Rx orders, SHA/Jubilee pre-authorizations, and M-Pesa Till receipts."
+  },
+  {
+    slug: 'vetagrovet-ke',
+    name: 'VetAgrovet KE',
+    port: 6700,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'vetagrovet-ke'),
+    archive: 'vetagrovet-ke-v1.0.0.tar.gz',
+    category: 'VETERINARY & AGROVET ERP',
+    priceKes: 'KES 28,000 (Self-Hosted) / KES 5,000/mo',
+    summary: "DVS animal drug batch tracking, vaccination/AI logs, farmer credit, and KRA eTIMS CSVs."
+  },
+  {
+    slug: 'garageauto-ke',
+    name: 'GarageAuto KE',
+    port: 6800,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'garageauto-ke'),
+    archive: 'garageauto-ke-v1.0.0.tar.gz',
+    category: 'AUTO GARAGE & SPARES ERP',
+    priceKes: 'KES 32,000 (Self-Hosted) / KES 5,500/mo',
+    summary: "Vehicle job cards, mechanic labor splits, spare-part markups, and insurance assessment quotes."
+  },
+  {
+    slug: 'carwashdetailing-ke',
+    name: 'CarWashDetailing KE',
+    port: 6900,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'carwashdetailing-ke'),
+    archive: 'carwashdetailing-ke-v1.0.0.tar.gz',
+    category: 'CAR WASH & DETAILING ERP',
+    priceKes: 'KES 22,000 (Self-Hosted) / KES 4,000/mo',
+    summary: "Vehicle plate check-in, attendant commission splits, M-Pesa Till verification, and fleet wash tabs."
+  },
+  {
+    slug: 'salonspapro-ke',
+    name: 'SalonSpaPro KE',
+    port: 7000,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'salonspapro-ke'),
+    archive: 'salonspapro-ke-v1.0.0.tar.gz',
+    category: 'SALON, BARBERSHOP & SPA ERP',
+    priceKes: 'KES 24,000 (Self-Hosted) / KES 4,200/mo',
+    summary: "Stylist commission splits, back-bar product tracking, M-Pesa Till verification, and VIP packages."
+  },
+  {
+    slug: 'gympulse-ke',
+    name: 'GymPulse KE',
+    port: 7100,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'gympulse-ke'),
+    archive: 'gympulse-ke-v1.0.0.tar.gz',
+    category: 'GYM & FITNESS STUDIO ERP',
+    priceKes: 'KES 26,000 (Self-Hosted) / KES 4,500/mo',
+    summary: "Membership expiry tracking, personal trainer session logs, and M-Pesa Paybill auto-renewals."
+  },
+  {
+    slug: 'dobidryclean-ke',
+    name: 'DobiDryClean KE',
+    port: 7200,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'dobidryclean-ke'),
+    archive: 'dobidryclean-ke-v1.0.0.tar.gz',
+    category: 'DRY CLEANER & LAUNDROMAT ERP',
+    priceKes: 'KES 25,000 (Self-Hosted) / KES 4,500/mo',
+    summary: "Garment tag barcode tracking, stain notes, express surcharges, and pickup alerts."
+  },
+  {
+    slug: 'bakerymill-ke',
+    name: 'BakeryMill KE',
+    port: 7300,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'bakerymill-ke'),
+    archive: 'bakerymill-ke-v1.0.0.tar.gz',
+    category: 'BAKERY & GRAIN MILL ERP',
+    priceKes: 'KES 36,000 (Self-Hosted) / KES 6,200/mo',
+    summary: "Flour sack yields, delivery van route dispatch, crate returns, and supermarket LPOs."
+  },
+  {
+    slug: 'butcherycold-ke',
+    name: 'ButcheryCold KE',
+    port: 7400,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'butcherycold-ke'),
+    archive: 'butcherycold-ke-v1.0.0.tar.gz',
+    category: 'BUTCHERY & MEAT DEPOT ERP',
+    priceKes: 'KES 30,000 (Self-Hosted) / KES 5,200/mo',
+    summary: "Carcass cold-weight shrinkage variance, cut-grade pricing, M-Pesa Till drops, and hotel LPOs."
+  },
+  {
+    slug: 'gascylinder-ke',
+    name: 'GasCylinder KE',
+    port: 7500,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'gascylinder-ke'),
+    archive: 'gascylinder-ke-v1.0.0.tar.gz',
+    category: 'LPG GAS DISTRIBUTOR ERP',
+    priceKes: 'KES 34,000 (Self-Hosted) / KES 5,800/mo',
+    summary: "6kg/13kg/50kg empty-vs-filled shell tracking, rider van reconciliation, and EPRA logs."
+  },
+  {
+    slug: 'solarpaygo-ke',
+    name: 'SolarPayGo KE',
+    port: 7600,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'solarpaygo-ke'),
+    archive: 'solarpaygo-ke-v1.0.0.tar.gz',
+    category: 'SOLAR PAYG & PUMP ERP',
+    priceKes: 'KES 42,000 (Self-Hosted) / KES 7,200/mo',
+    summary: "PAYG installment plans, M-Pesa Paybill unlock tokens, commissioning, and warranty serials."
+  },
+  {
+    slug: 'ispwifibill-ke',
+    name: 'ISPWifiBill KE',
+    port: 7700,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'ispwifibill-ke'),
+    archive: 'ispwifibill-ke-v1.0.0.tar.gz',
+    category: 'LOCAL FIBER ISP BILLING ERP',
+    priceKes: 'KES 40,000 (Self-Hosted) / KES 6,800/mo',
+    summary: "PPPoE/Hotspot subscriber renewals, M-Pesa Paybill auto-reconnection, ONT serials, and CAK CSVs."
+  },
+  {
+    slug: 'guardpatrol-ke',
+    name: 'GuardPatrol KE',
+    port: 7800,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'guardpatrol-ke'),
+    archive: 'guardpatrol-ke-v1.0.0.tar.gz',
+    category: 'PRIVATE SECURITY & GUARDING ERP',
+    priceKes: 'KES 44,000 (Self-Hosted) / KES 7,500/mo',
+    summary: "PSRA guard deployment rosters, shift attendance, equipment handovers, and client site billing."
+  },
+  {
+    slug: 'eventtenthire-ke',
+    name: 'EventTentHire KE',
+    port: 7900,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'eventtenthire-ke'),
+    archive: 'eventtenthire-ke-v1.0.0.tar.gz',
+    category: 'EVENTS, TENT/PA HIRE & CATERING ERP',
+    priceKes: 'KES 28,000 (Self-Hosted) / KES 4,800/mo',
+    summary: "Tent/chair/PA dispatch & breakage deposits, event date calendar, and M-Pesa milestone receipts."
+  },
+  {
+    slug: 'printstudio-ke',
+    name: 'PrintStudio KE',
+    port: 8000,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'printstudio-ke'),
+    archive: 'printstudio-ke-v1.0.0.tar.gz',
+    category: 'PRINTING PRESS & SIGNAGE ERP',
+    priceKes: 'KES 27,000 (Self-Hosted) / KES 4,800/mo',
+    summary: "Job-ticket estimator (banners, cards, merch), media wastage tracking, and KRA eTIMS LPO billing."
+  },
+  {
+    slug: 'toursafari-ke',
+    name: 'TourSafari KE',
+    port: 8100,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'toursafari-ke'),
+    archive: 'toursafari-ke-v1.0.0.tar.gz',
+    category: 'TOUR OPERATOR & SAFARI FLEET ERP',
+    priceKes: 'KES 46,000 (Self-Hosted) / KES 8,000/mo',
+    summary: "USD/KES safari quotes, KWS park & conservancy fee splits, driver allowances, and TRA Levy exports."
+  },
+  {
+    slug: 'drivingschool-ke',
+    name: 'DrivingSchool KE',
+    port: 8200,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'drivingschool-ke'),
+    archive: 'drivingschool-ke-v1.0.0.tar.gz',
+    category: 'NTSA DRIVING SCHOOL ERP',
+    priceKes: 'KES 30,000 (Self-Hosted) / KES 5,200/mo',
+    summary: "NTSA TIMS/PDL student tracking, practical lesson logs, vehicle fuel logs, and installment fees."
+  },
+  {
+    slug: 'estatehoa-ke',
+    name: 'EstateHOA KE',
+    port: 8300,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'estatehoa-ke'),
+    archive: 'estatehoa-ke-v1.0.0.tar.gz',
+    category: 'GATED COMMUNITY & HOA ERP',
+    priceKes: 'KES 32,000 (Self-Hosted) / KES 5,500/mo',
+    summary: "Monthly service-charge billing, M-Pesa Paybill reconciliation, visitor gate passes, and AGM ledgers."
+  },
+  {
+    slug: 'wasterecycle-ke',
+    name: 'WasteRecycle KE',
+    port: 8400,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'wasterecycle-ke'),
+    archive: 'wasterecycle-ke-v1.0.0.tar.gz',
+    category: 'GARBAGE & RECYCLING ERP',
+    priceKes: 'KES 34,000 (Self-Hosted) / KES 5,800/mo',
+    summary: "Estate collection route subscriptions, weighbridge scrap/PET intake payouts, and NEMA manifests."
+  },
+  {
+    slug: 'saccodividend-ke',
+    name: 'SaccoDividend KE',
+    port: 8500,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'saccodividend-ke'),
+    archive: 'saccodividend-ke-v1.0.0.tar.gz',
+    category: 'SASRA SACCO DIVIDEND & REBATE ERP',
+    priceKes: 'KES 55,000 (Self-Hosted) / KES 9,500/mo',
+    summary: "Member share-capital dividend & BOSA deposit interest-rebate calculator, 5% KRA withholding tax deduction, and bulk M-Pesa B2C payout CSVs."
+  },
+  {
+    slug: 'tenderbid-ke',
+    name: 'TenderBid KE',
+    port: 8600,
+    dir: path.join(HOME, 'kenya-b2b-suite-catalog', 'engines', 'tenderbid-ke'),
+    archive: 'tenderbid-ke-v1.0.0.tar.gz',
+    category: 'PPRA / IFMIS TENDER & AGPO BID ERP',
+    priceKes: 'KES 45,000 (Self-Hosted) / KES 7,800/mo',
+    summary: "PPRA/IFMIS tender pipeline, bank bid-bond expiry alerts, BOQ markup estimator, and KRA TCC/CR12/AGPO compliance tracking."
   }
 ];
 
