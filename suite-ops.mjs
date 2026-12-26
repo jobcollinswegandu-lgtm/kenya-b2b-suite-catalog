@@ -33,7 +33,7 @@ function runBackup() {
   fs.mkdirSync(BACKUPS_DIR, { recursive: true });
   const stamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
   const out = path.join(BACKUPS_DIR, 'kenya-b2b-data-' + stamp + '.tar.gz');
-  execSync("sh -c 'tar -czf \"" + out + "\" -C \"" + __dirname + "\" engines/*/data'");
+  execSync("sh -c 'cd \"" + __dirname + "\" && tar -czf \"" + out + "\" engines/*/data'");
   const size = fs.statSync(out).size;
   console.log('[BACKUP CREATED] ' + out + ' (' + size + ' bytes)');
 }
