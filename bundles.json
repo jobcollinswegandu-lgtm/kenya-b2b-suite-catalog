@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-26T09:46:37.297Z",
+  "bundles": [
+    {
+      "id": "BUNDLE-HEALTH-MAX",
+      "name": "AfyaMax Healthcare & Diagnostics Pack",
+      "targetBuyer": "Level 4/5 Hospitals, Polyclinics, Diagnostic Labs & Retail Pharmacies",
+      "engines": [
+        "hospitalerp-afyamax",
+        "dawavault-ke",
+        "labmedics-ke",
+        "opticare-ke"
+      ],
+      "individualKes": 300000,
+      "bundleKes": 225000,
+      "monthlyKes": 28000,
+      "savingsKes": 75000
+    },
+    {
+      "id": "BUNDLE-FINANCE-SACCO",
+      "name": "SaccoCore Banking & Lending Suite",
+      "targetBuyer": "Deposit-Taking SACCOs, Chamas, Microfinance & Credit Institutions",
+      "engines": [
+        "saccocore-cbs",
+        "saccodividend-ke",
+        "chamaledger-ke",
+        "microlend-ke"
+      ],
+      "individualKes": 280000,
+      "bundleKes": 210000,
+      "monthlyKes": 26000,
+      "savingsKes": 70000
+    },
+    {
+      "id": "BUNDLE-AGRI-FACTORY",
+      "name": "AgriFactory & Cold-Chain Export Pack",
+      "targetBuyer": "Coffee/Tea Cooperatives, Agro-Processors, Cold Storage & Vet Distributors",
+      "engines": [
+        "coffeetea-factory",
+        "coldchain-agro-ke",
+        "vetagrovet-ke",
+        "butcherycold-ke"
+      ],
+      "individualKes": 270000,
+      "bundleKes": 199000,
+      "monthlyKes": 24500,
+      "savingsKes": 71000
+    },
+    {
+      "id": "BUNDLE-EDU-INSTITUTE",
+      "name": "ElimuCampus University & TVET Pack",
+      "targetBuyer": "Universities, TVET Colleges, Technical Academies & Driving Schools",
+      "engines": [
+        "unicollege-erp",
+        "drivingschool-ke",
+        "printstudio-ke",
+        "ispwifibill-ke"
+      ],
+      "individualKes": 260000,
+      "bundleKes": 190000,
+      "monthlyKes": 22500,
+      "savingsKes": 70000
+    },
+    {
+      "id": "BUNDLE-FLEET-LOGISTICS",
+      "name": "Safari & Fleet Operations Command Pack",
+      "targetBuyer": "Courier Networks, Clearing Agents, Fuel Stations, Garages & Tour Operators",
+      "engines": [
+        "mzigotrack-ke",
+        "clearanceport-ke",
+        "mafutafleet-ke",
+        "garageauto-ke",
+        "toursafari-ke"
+      ],
+      "individualKes": 225000,
+      "bundleKes": 165000,
+      "monthlyKes": 19500,
+      "savingsKes": 60000
+    }
+  ]
+}
