@@ -1,93 +1,52 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <title>VisimaPay KE - Borehole & Estate Water Utility OS</title>
-  <style>
-    body { font-family: system-ui, sans-serif; background: #071318; color: #f0f9ff; margin: 0; padding: 24px; }
-    header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #164e63; padding-bottom: 16px; margin-bottom: 24px; }
-    .badge { background: #06b6d4; color: #083344; padding: 4px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 24px; }
-    .card { background: #0c1f29; border: 1px solid #155e75; border-radius: 10px; padding: 16px; }
-    .card h3 { margin: 0 0 8px; font-size: 12px; color: #67e8f9; text-transform: uppercase; }
-    .card .val { font-size: 24px; font-weight: 700; }
-    .danger { color: #f87171; } .ok { color: #34d399; }
-    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
-    th, td { text-align: left; padding: 10px; border-bottom: 1px solid #164e63; }
-    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-    input, select, button { padding: 8px 10px; border-radius: 6px; border: 1px solid #155e75; background: #082f49; color: #fff; margin: 4px 0; width: 100%; box-sizing: border-box; }
-    button { background: #0284c7; border: none; font-weight: 600; cursor: pointer; margin-top: 8px; }
-    a.btn { background: #0d9488; color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; }
-  </style>
-</head>
-<body>
-  <header>
-    <div>
-      <h1 style="margin:0;">VisimaPay KE <span class="badge">PORT 5600 &#8226; LIVE</span></h1>
-      <small style="color:#67e8f9;">Tiered Meter Billing, M-Pesa Paybill Reconciliation & Non-Revenue Water Loss Monitor</small>
-    </div>
-    <a class="btn" href="/api/export/billing.csv">Export Billing CSV</a>
-  </header>
-  <div class="grid" id="kpis"></div>
-  <div class="cols">
-    <div class="card">
-      <h2 style="margin-top:0;font-size:16px;">Submit Monthly Water Meter Reading</h2>
-      <form id="readingForm">
-        <select name="accountRef" id="meterSelect"></select>
-        <input name="currReadingM3" type="number" step="0.1" placeholder="New Meter Reading (m3)" required />
-        <button type="submit">Generate Tiered Bill</button>
-      </form>
-    </div>
-    <div class="card">
-      <h2 style="margin-top:0;font-size:16px;">Reconcile M-Pesa Paybill Payment</h2>
-      <form id="mpesaForm">
-        <input name="accountRef" placeholder="Account Ref (e.g. HSE-B4)" required />
-        <input name="mpesaReceipt" placeholder="M-Pesa Receipt (e.g. SLM901T2)" required />
-        <input name="amountKes" type="number" placeholder="Amount Paid (KES)" required />
-        <input name="payerPhone" placeholder="Payer Phone (071...)" />
-        <button type="submit">Match & Clear Balance</button>
-      </form>
-    </div>
-  </div>
-  <div class="card" style="margin-top:20px;">
-    <h2 style="margin-top:0;font-size:16px;">Customer Meter Ledger & Disconnection Queue</h2>
-    <table>
-      <thead><tr><th>Account</th><th>Meter</th><th>Customer</th><th>Zone</th><th>Prev -> Curr (m3)</th><th>Balance</th><th>Status</th></tr></thead>
-      <tbody id="accRows"></tbody>
-    </table>
-  </div>
-  <script>
-    async function load() {
-      const res = await fetch("/api/state");
-      const data = await res.json();
-      const s = data.summary;
-      document.getElementById("kpis").innerHTML =
-        "<div class=card><h3>Connected Meters</h3><div class=val>" + s.customerCount + " Units</div></div>" +
-        "<div class=card><h3>M-Pesa Collected</h3><div class='val ok'>KES " + s.totalCollectedKes.toLocaleString() + "</div></div>" +
-        "<div class=card><h3>Total Arrears</h3><div class='val " + (s.totalArrearsKes > 0 ? "danger" : "ok") + "'>KES " + s.totalArrearsKes.toLocaleString() + "</div></div>" +
-        "<div class=card><h3>Non-Revenue Water Loss</h3><div class='val " + (s.leakAlert ? "danger" : "ok") + "'>" + s.nrwLossPct + "%</div></div>";
-      document.getElementById("meterSelect").innerHTML = data.accounts.map(a =>
-        "<option value='" + a.accountRef + "'>" + a.accountRef + " - " + a.customerName + " (Curr: " + a.currReadingM3 + " m3)</option>"
-      ).join("");
-      document.getElementById("accRows").innerHTML = data.accounts.map(a =>
-        "<tr><td><strong>" + a.accountRef + "</strong></td><td>" + a.meterNo + "</td><td>" + a.customerName + "</td><td>" + a.zone + "</td><td>" +
-        a.currReadingM3 + " (" + (a.currReadingM3 - a.prevReadingM3) + " a.prevReadingM3 + " -> " + a.currReadingM3 + " (" + (a.currReadingM3 - a.prevReadingM3) + " m3)</td><td>KES " + a.balanceKes.toLocaleString() + "</td><td>" + a.status + "</td></tr>"
-      ).join("");
-    }
-    document.getElementById("readingForm").onsubmit = async (e) => {
-      e.preventDefault();
-      const body = Object.fromEntries(new FormData(e.target));
-      await fetch("/api/readings", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-      e.target.reset(); load();
-    };
-    document.getElementById("mpesaForm").onsubmit = async (e) => {
-      e.preventDefault();
-      const body = Object.fromEntries(new FormData(e.target));
-      await fetch("/api/mpesa", { method: "POST", headers: { "Content-Type": "application/json" }, boddy: JSON.stringify(body) });
-      e.target.reset(); load();
-    };
-    new EventSource("/api/events").addEventListener("update", load);
-    load();
-  </script>
-</body>
-</html>
+
+Visimapay KE — Institutional Kenya B2B Flagship
+
+body{font-family:system-ui,-apple-system,sans-serif;background:#0b1120;color:#f8fafc;margin:0;padding:24px}
+.wrap{max-width:1080px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid #1e293b;padding-bottom:16px}
+.badge{background:#14532d;color:#4ade80;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:20px 0}
+.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:16px}
+.kpi{font-size:26px;font-weight:800;color:#38bdf8;margin-top:6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+input,button{background:#0f172a;border:1px solid #334155;color:#f8fafc;padding:10px 12px;border-radius:8px;font-size:14px}
+button{background:#2563eb;border:none;font-weight:600;cursor:pointer}
+button.sec{background:#059669}
+table{width:100%;border-collapse:collapse;background:#111827;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:12px;border-bottom:1px solid #1f2937;font-size:14px}
+th{color:#94a3b8;font-size:12px;text-transform:uppercase}
+
+Visimapay KESelf-hosted Kenyan B2B operations, M-Pesa Daraja reconciliation & KRA eTIMS-ready ledger for Visimapay KE.
+ACTIVEExport Audit CSV
+
+Gross Reconciled Volume (KES)KES 0
+Active Ledger Entries0
+M-Pesa Daraja C2B / STKREADY
+
+Post New Operational Entry
+
+
+
+
+Post Entry
+Simulate M-Pesa C2B
+
+IDReferenceWorkflow TypeAmount (KES)StatusAudit Trail
+
+async function load(){
+  const res = await fetch("/api/state"); const data = await res.json();
+  document.getElementById("totalKes").textContent = "KES " + Number(data.totalKes || 0).toLocaleString();
+  document.getElementById("recCount").textContent = data.count;
+  document.getElementById("licBadge").textContent = data.license?.tier || data.license?.mode || "ACTIVE";
+  document.getElementById("tbody").innerHTML = data.records.map(r => ""+r.id+""+r.ref+""+r.type+""+Number(r.amount).toLocaleString()+""+r.status+""+r.meta+"").join("");
+}
+document.getElementById("entryForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  await fetch("/api/records", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ ref: document.getElementById("ref").value, type: document.getElementById("type").value, amount: Number(document.getElementById("amount").value) }) });
+  e.target.reset(); load();
+});
+document.getElementById("simMpesa").addEventListener("click", async () => {
+  await fetch("/api/mpesa/c2b-callback", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ TransAmount: 15000, MSISDN: "254712345678", BillRefNumber: "INST-" + Math.floor(100 + Math.random()*899) }) });
+  load();
+});
+load();

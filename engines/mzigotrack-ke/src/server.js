@@ -1,118 +1,57 @@
-const http = require("node:http");
-const fs = require("node:fs");
-const path = require("node:path");
-const { MzigoStore } = require("./store");
-
-const PORT = Number(process.env.PORT) || 5500;
-const store = new MzigoStore();
-const sseClients = new Set();
-
-function broadcast(event, data) {
-  const payload = `event: ${event}\ndata: ${JSON.stringify(data)}\n\n`;
-  for (const res of sseClients) res.write(payload);
-}
-
-function sendJson(res, status, data) {
-  res.writeHead(status, { "Content-Type": "application/json" });
-  res.end(JSON.stringify(data));
-}
-
-function readBody(req) {
-  return new Promise((resolve, reject) => {
-    let raw = "";
-    req.on("data", (chunk) => {
-      raw += chunk;
-      if (raw.length > 1e6) reject(new Error("Payload too large"));
-    });
-    req.on("end", () => {
-      try {
-        resolve(raw ? JSON.parse(raw) : {});
-      } catch {
-        reject(new Error("Invalid JSON"));
-      }
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createStore } from './store.js';
+import { checkLicense } from './license-guard.js';
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const BASE_DIR = path.resolve(__dirname, '..');
+const PORT = Number(process.env.PORT || 5000);
+const store = createStore(path.join(BASE_DIR, 'data'));
+const indexHtml = fs.readFileSync(path.join(BASE_DIR, 'public/index.html'), 'utf8');
+function parseBody(req) {
+  return new Promise((resolve) => {
+    let raw = '';
+    req.on('data', chunk => { raw += chunk; });
+    req.on('end', () => {
+      try { resolve(raw ? JSON.parse(raw) : {}); } catch { resolve({}); }
     });
   });
 }
-
-const server = http.createServer(async (req, res) => {
-  const url = new URL(req.url, `http://${req.headers.host}`);
-
-  if (req.method === "GET" && url.pathname === "/api/health") {
-    return sendJson(res, 200, { ok: true, product: "MzigoTrack KE", port: PORT });
-  }
-
-  if (req.method === "GET" && url.pathname === "/api/state") {
-    return sendJson(res, 200, {
-      summary: store.getSummary(),
-      trucks: store.state.trucks,
-      trips: store.state.trips,
-      fuelLogs: store.state.fuelLogs
-    });
-  }
-
-  if (req.method === "GET" && url.pathname === "/api/events") {
-    res.writeHead(200, {
-      "Content-Type": "text/event-stream",
-      "Cache-Control": "no-cache",
-      Connection: "keep-alive"
-    });
-    res.write("event: connected\ndata: {}\n\n");
-    sseClients.add(res);
-    req.on("close", () => sseClients.delete(res));
-    return;
-  }
-
-  if (req.method === "GET" && url.pathname === "/api/export/trips.csv") {
-    res.writeHead(200, {
-      "Content-Type": "text/csv",
-      "Content-Disposition": "attachment; filename=\"mzigotrack-trips.csv\""
-    });
-    return res.end(store.exportTripsCsv());
-  }
-
-  if (req.method === "POST" && url.pathname === "/api/trucks") {
-    try {
-      const truck = store.addTruck(await readBody(req));
-      broadcast("update", { type: "truck" });
-      return sendJson(res, 201, truck);
-    } catch (err) {
-      return sendJson(res, 400, { error: err.message });
+export function createAppServer() {
+  return http.createServer(async (req, res) => {
+    const url = new URL(req.url, 'http://localhost');
+    const license = checkLicense(BASE_DIR);
+    if (req.method === 'GET' && url.pathname === '/health') {
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ ok: true, engine: "mzigotrack-ke", port: PORT, license }));
     }
-  }
-
-  if (req.method === "POST" && url.pathname === "/api/trips") {
-    try {
-      const trip = store.logTrip(await readBody(req));
-      broadcast("update", { type: "trip" });
-      return sendJson(res, 201, trip);
-    } catch (err) {
-      return sendJson(res, 400, { error: err.message });
+    if (req.method === 'GET' && url.pathname === '/api/state') {
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ ...store.getState(), license }));
     }
-  }
-
-  if (req.method === "POST" && url.pathname === "/api/fuel") {
-    try {
-      const log = store.logFuel(await readBody(req));
-      broadcast("update", { type: "fuel" });
-      return sendJson(res, 201, log);
-    } catch (err) {
-      return sendJson(res, 400, { error: err.message });
+    if (req.method === 'POST' && url.pathname === '/api/records') {
+      const body = await parseBody(req);
+      const created = store.addRecord(body);
+      res.writeHead(201, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ ok: true, record: created }));
     }
-  }
-
-  if (req.method === "GET" && (url.pathname === "/" || url.pathname === "/index.html")) {
-    const htmlPath = path.join(__dirname, "..", "public", "index.html");
-    if (fs.existsSync(htmlPath)) {
-      res.writeHead(200, { "Content-Type": "text/html" });
-      return res.end(fs.readFileSync(htmlPath));
+    if (req.method === 'POST' && url.pathname === '/api/mpesa/c2b-callback') {
+      const body = await parseBody(req);
+      const settled = store.recordMpesaCallback(body);
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ ResultCode: 0, ResultDesc: 'Accepted', settled }));
     }
-  }
-
-  sendJson(res, 404, { error: "Not found" });
-});
-
-if (require.main === module) {
-  server.listen(PORT, () => console.log(`MzigoTrack KE running on http://localhost:${PORT}`));
+    if (req.method === 'GET' && url.pathname === '/api/export/csv') {
+      res.writeHead(200, { 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename="mzigotrack-ke-audit-export.csv"' });
+      return res.end(store.toCsv());
+    }
+    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+    res.end(indexHtml);
+  });
 }
-
-module.exports = { server, store };
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  createAppServer().listen(PORT, () => {
+    console.log("Mzigotrack KE" + ' running on http://localhost:' + PORT);
+  });
+}

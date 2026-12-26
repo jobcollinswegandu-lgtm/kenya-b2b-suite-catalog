@@ -15,7 +15,7 @@ export function verifyLicenseKey(key) {
     const expected = crypto.createHmac('sha256', SECRET).update(payload).digest('hex').slice(0, 16).toUpperCase();
     if (sig.toUpperCase() === expected) return { valid: true, tier: 'COMMERCIAL', key: clean };
   }
-  return { valid: false, reason: 'Invalid license format for ' + "ChamaLedger KE" };
+  return { valid: false, reason: 'Invalid license format for Chamaledger KE' };
 }
 export function checkLicense(baseDir) {
   if (process.env.NEXUS_DEV_MODE === '1' || process.env.NODE_ENV === 'test') return { valid: true, mode: 'DEV_OR_TEST' };

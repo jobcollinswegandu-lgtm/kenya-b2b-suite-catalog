@@ -1,0 +1,53 @@
+{
+  "records": [
+    {
+      "id": "MPESA-RKL6322447",
+      "ref": "TEST-MPESA (254700000000)",
+      "type": "M-Pesa Daraja C2B Instant Settlement",
+      "amount": 10000,
+      "status": "RECONCILED",
+      "meta": "Daraja Callback RKL6322447"
+    },
+    {
+      "id": "HOS-1004",
+      "ref": "TEST-001",
+      "type": "Institutional Audit",
+      "amount": 25000,
+      "status": "POSTED",
+      "meta": "M-Pesa Daraja C2B / eTIMS Synced • 2026-12-26"
+    },
+    {
+      "id": "AFY-2001",
+      "ref": "IPD-W3B04 • Samuel Ochieng",
+      "type": "Inpatient Ward + Theatre Package",
+      "amount": 118500,
+      "status": "SHA_SUBMITTED",
+      "meta": "SHA Pre-Auth #KE-99412 • Co-pay Cleared via M-Pesa"
+    },
+    {
+      "id": "AFY-2002",
+      "ref": "OPD-4410 • Amina Hassan",
+      "type": "Specialist Consult + Full Haemogram LIS",
+      "amount": 7800,
+      "status": "PAID",
+      "meta": "Jubilee Health Smart Card • eTIMS Receipt Issued"
+    },
+    {
+      "id": "AFY-2003",
+      "ref": "RAD-119 • David Kiprop",
+      "type": "CT Scan Contrast + Pharmacy Rx",
+      "amount": 24500,
+      "status": "BILLED",
+      "meta": "Ward B Discharge Summary Ready"
+    }
+  ],
+  "mpesaHooks": [
+    {
+      "transId": "RKL6322447",
+      "amount": 10000,
+      "msisdn": "254700000000",
+      "accountRef": "TEST-MPESA",
+      "receivedAt": "2026-12-26T09:12:02.447Z"
+    }
+  ]
+}

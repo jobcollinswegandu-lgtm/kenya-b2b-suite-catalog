@@ -1,26 +1,98 @@
 import fs from 'node:fs';
 import path from 'node:path';
-export function createStore(dataFile, seedRecords) {
-  fs.mkdirSync(path.dirname(dataFile), { recursive: true });
-  if (!fs.existsSync(dataFile)) fs.writeFileSync(dataFile, JSON.stringify({ records: seedRecords }, null, 2));
-  const read = () => JSON.parse(fs.readFileSync(dataFile, 'utf8'));
-  const write = (state) => { const tmp = dataFile + '.tmp'; fs.writeFileSync(tmp, JSON.stringify(state, null, 2)); fs.renameSync(tmp, dataFile); };
+const SEED = [
+  {
+    "id": "HOS-1001",
+    "ref": "ACC-014 • Nairobi CBD Branch",
+    "type": "Primary Client Billing & eTIMS Invoice",
+    "amount": 42500,
+    "status": "PAID_MPESA",
+    "meta": "M-Pesa Daraja C2B RKL84P19 • 16% VAT Reconciled"
+  },
+  {
+    "id": "HOS-1002",
+    "ref": "ACC-027 • Mombasa / Nakuru Ops",
+    "type": "Contract Service / Stock Dispatch",
+    "amount": 68000,
+    "status": "POSTED",
+    "meta": "Audit Trail Verified • Auto-Backup Ready"
+  },
+  {
+    "id": "HOS-1003",
+    "ref": "ACC-039 • Corporate Retainer",
+    "type": "Recurring Monthly Settlement",
+    "amount": 29500,
+    "status": "RECONCILED",
+    "meta": "Paybill Settlement • Zero Discrepancy"
+  }
+];
+export function createStore(dataDir) {
+  fs.mkdirSync(dataDir, { recursive: true });
+  const file = path.join(dataDir, 'ledger.json');
+  if (!fs.existsSync(file)) {
+    fs.writeFileSync(file, JSON.stringify({ records: SEED, mpesaHooks: [] }, null, 2));
+  }
+  const read = () => JSON.parse(fs.readFileSync(file, 'utf8'));
+  const write = (next) => {
+    const tmp = file + '.tmp';
+    fs.writeFileSync(tmp, JSON.stringify(next, null, 2));
+    fs.renameSync(tmp, file);
+  };
   return {
-    getAll() { return read().records || []; },
-    add(item) {
-      const state = read();
-      const rec = {
-        id: "HOS-" + String((state.records?.length || 0) + 1).padStart(3, '0'),
-        member: String(item.member || 'Unnamed Entry'),
-        type: String(item.type || 'Standard'),
-        amount: Number(item.amount || 0),
-        ref: String(item.ref || 'N/A'),
-        status: String(item.status || 'RECORDED'),
-        createdAt: new Date().toISOString().slice(0, 10)
+    getState() {
+      const db = read();
+      const totalKes = db.records.reduce((s, r) => s + Number(r.amount || 0), 0);
+      return {
+        engine: "hospitalitypos-ke",
+        name: "Hospitalitypos KE",
+        count: db.records.length,
+        totalKes,
+        records: db.records,
+        mpesaHooks: db.mpesaHooks
       };
-      state.records = [rec, ...(state.records || [])];
-      write(state);
+    },
+    addRecord(input) {
+      const db = read();
+      const rec = {
+        id: "HOS-" + (1000 + db.records.length + 1),
+        ref: String(input.ref || 'Walk-in Institutional Entry'),
+        type: String(input.type || 'Standard Posting'),
+        amount: Number(input.amount || 0),
+        status: String(input.status || 'POSTED'),
+        meta: String(input.meta || 'M-Pesa Daraja C2B / eTIMS Synced • ' + new Date().toISOString().slice(0, 10))
+      };
+      db.records.unshift(rec);
+      write(db);
       return rec;
+    },
+    recordMpesaCallback(payload) {
+      const db = read();
+      const entry = {
+        transId: payload.TransID || 'RKL' + Date.now().toString().slice(-7),
+        amount: Number(payload.TransAmount || 0),
+        msisdn: payload.MSISDN || '254700000000',
+        accountRef: payload.BillRefNumber || 'INST-001',
+        receivedAt: new Date().toISOString()
+      };
+      db.mpesaHooks.unshift(entry);
+      db.records.unshift({
+        id: 'MPESA-' + entry.transId,
+        ref: entry.accountRef + ' (' + entry.msisdn + ')',
+        type: 'M-Pesa Daraja C2B Instant Settlement',
+        amount: entry.amount,
+        status: 'RECONCILED',
+        meta: 'Daraja Callback ' + entry.transId
+      });
+      write(db);
+      return entry;
+    },
+    toCsv() {
+      const { records } = read();
+      const rows = ['ID,Reference,Type,Amount_KES,Status,Audit_Metadata'];
+      for (const r of records) {
+        rows.push([r.id, r.ref, r.type, r.amount, r.status, r.meta].map(v => '"' + String(v).replaceAll('"', '""') + '"').join(','));
+      }
+      return rows.join(String.fromCharCode(10));
     }
   };
 }

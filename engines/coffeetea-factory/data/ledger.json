@@ -1,0 +1,53 @@
+{
+  "records": [
+    {
+      "id": "MPESA-RKL6324106",
+      "ref": "TEST-MPESA (254700000000)",
+      "type": "M-Pesa Daraja C2B Instant Settlement",
+      "amount": 10000,
+      "status": "RECONCILED",
+      "meta": "Daraja Callback RKL6324106"
+    },
+    {
+      "id": "COF-1004",
+      "ref": "TEST-001",
+      "type": "Institutional Audit",
+      "amount": 25000,
+      "status": "POSTED",
+      "meta": "M-Pesa Daraja C2B / eTIMS Synced • 2026-12-26"
+    },
+    {
+      "id": "CTF-4001",
+      "ref": "FM-1088 • Joseph Njoroge (420 kg)",
+      "type": "Grade AA Cherry Delivery Ticket",
+      "amount": 54600,
+      "status": "WEIGHED",
+      "meta": "Wet Mill Batch #BM-19 • Advance KES 30/kg + Bonus Pool"
+    },
+    {
+      "id": "CTF-4002",
+      "ref": "LOT-NCE-77 • Nairobi Coffee Exchange",
+      "type": "Auction Settlement (60 Bags AA/AB)",
+      "amount": 2840000,
+      "status": "SETTLED",
+      "meta": "USD 21,846 @ 130.00 • 82% Farmer Payout Rate"
+    },
+    {
+      "id": "CTF-4003",
+      "ref": "FM-2104 • Beatrice Nyambura (315 kg)",
+      "type": "Green Leaf First & Second Payment",
+      "amount": 28980,
+      "status": "PAID_MPESA",
+      "meta": "Fertilizer Input Deduction KES 4,200 Reconciled"
+    }
+  ],
+  "mpesaHooks": [
+    {
+      "transId": "RKL6324106",
+      "amount": 10000,
+      "msisdn": "254700000000",
+      "accountRef": "TEST-MPESA",
+      "receivedAt": "2026-12-26T09:12:04.106Z"
+    }
+  ]
+}

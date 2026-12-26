@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "id": "GUA-1001",
+      "ref": "ACC-014 • Nairobi CBD Branch",
+      "type": "Primary Client Billing & eTIMS Invoice",
+      "amount": 42500,
+      "status": "PAID_MPESA",
+      "meta": "M-Pesa Daraja C2B RKL84P19 • 16% VAT Reconciled"
+    },
+    {
+      "id": "GUA-1002",
+      "ref": "ACC-027 • Mombasa / Nakuru Ops",
+      "type": "Contract Service / Stock Dispatch",
+      "amount": 68000,
+      "status": "POSTED",
+      "meta": "Audit Trail Verified • Auto-Backup Ready"
+    },
+    {
+      "id": "GUA-1003",
+      "ref": "ACC-039 • Corporate Retainer",
+      "type": "Recurring Monthly Settlement",
+      "amount": 29500,
+      "status": "RECONCILED",
+      "meta": "Paybill Settlement • Zero Discrepancy"
+    }
+  ],
+  "mpesaHooks": []
+}

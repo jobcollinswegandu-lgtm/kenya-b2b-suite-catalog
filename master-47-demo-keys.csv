@@ -1,0 +1,5 @@
+Slug,Product_Name,Port,Price_KES,Monthly_KES,Badge,Demo_Key_Pro,Archive_File
+"saccocore-cbs","SaccoCore CBS","8300","145000","18500","INSTITUTIONAL FLAGSHIP","NXF-SACCOCORE-CBS-SELF_HOSTED_PRO-1FD10A71F171","saccocore-cbs-v1.0.0.tar.gz"
+"hospitalerp-afyamax","HospitalERP AfyaMax","8400","165000","22000","INSTITUTIONAL FLAGSHIP","NXF-HOSPITALERP-AFYAMAX-SELF_HOSTED_PRO-1E14E10F3396","hospitalerp-afyamax-v1.0.0.tar.gz"
+"unicollege-erp","UniCollege ERP","8500","125000","15000","INSTITUTIONAL FLAGSHIP","NXF-UNICOLLEGE-ERP-SELF_HOSTED_PRO-49339BFC245F","unicollege-erp-v1.0.0.tar.gz"
+"coffeetea-factory","CoffeeTea Factory ERP","8600","135000","16500","INSTITUTIONAL FLAGSHIP","NXF-COFFEETEA-FACTORY-SELF_HOSTED_PRO-07DD87F9B5E9","coffeetea-factory-v1.0.0.tar.gz"

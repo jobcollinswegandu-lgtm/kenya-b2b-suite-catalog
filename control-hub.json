@@ -1,5 +1,5 @@
 {
-  "nextTestPort": 4167,
+  "nextTestPort": 4171,
   "nextProdPort": 5167,
   "projects": {
     "01-Web-and-Platform-Hubs/cinema-hub": {
@@ -5220,6 +5220,134 @@
         "deployTarget": "npm CLI / GitHub Releases",
         "completionPct": 65,
         "marketStatus": "ongoing"
+      }
+    },
+    "01-Kenya-B2B-Suite/saccocore-cbs": {
+      "id": "01-Kenya-B2B-Suite/saccocore-cbs",
+      "category": "01-Kenya-B2B-Suite",
+      "slug": "saccocore-cbs",
+      "realDir": "/home/administrator/kenya-b2b-suite-catalog/engines/saccocore-cbs",
+      "testPort": 4167,
+      "prodPort": 8300,
+      "healthPath": "/health",
+      "lastTestStatus": "passed",
+      "lastTestedAt": "2026-12-26T09:12:04.370Z",
+      "envVars": {
+        "test": {},
+        "prod": {
+          "PORT": "8300"
+        }
+      },
+      "catalog": {
+        "title": "SaccoCore CBS",
+        "summary": "SASRA-compliant Core Banking System with FOSA/BOSA ledgers, employer check-off processing, loan committee appraisal, and dividend waterfall.",
+        "priceKes": 145000,
+        "monthlyKes": 18500,
+        "buyer": "Deposit-Taking SACCOs, Microfinance Institutions & Employee Credit Unions",
+        "hotChannels": [
+          "Direct Enterprise Sales",
+          "NEXUS FORGE Portal"
+        ],
+        "hotBadge": "INSTITUTIONAL FLAGSHIP",
+        "deployTarget": "Self-Hosted Node.js / VPS / Docker",
+        "completionPct": 100,
+        "marketStatus": "ready"
+      }
+    },
+    "01-Kenya-B2B-Suite/hospitalerp-afyamax": {
+      "id": "01-Kenya-B2B-Suite/hospitalerp-afyamax",
+      "category": "01-Kenya-B2B-Suite",
+      "slug": "hospitalerp-afyamax",
+      "realDir": "/home/administrator/kenya-b2b-suite-catalog/engines/hospitalerp-afyamax",
+      "testPort": 4168,
+      "prodPort": 8400,
+      "healthPath": "/health",
+      "lastTestStatus": "passed",
+      "lastTestedAt": "2026-12-26T09:12:04.370Z",
+      "envVars": {
+        "test": {},
+        "prod": {
+          "PORT": "8400"
+        }
+      },
+      "catalog": {
+        "title": "HospitalERP AfyaMax",
+        "summary": "Full hospital ERP covering OPD/IPD ward bed occupancy, theatre & lab LIS orders, SHA/private insurance EDI claims, and pharmacy billing.",
+        "priceKes": 165000,
+        "monthlyKes": 22000,
+        "buyer": "Level 4 & 5 Private Hospitals, Surgical Centers & Multi-Specialty Polyclinics",
+        "hotChannels": [
+          "Direct Enterprise Sales",
+          "NEXUS FORGE Portal"
+        ],
+        "hotBadge": "INSTITUTIONAL FLAGSHIP",
+        "deployTarget": "Self-Hosted Node.js / VPS / Docker",
+        "completionPct": 100,
+        "marketStatus": "ready"
+      }
+    },
+    "01-Kenya-B2B-Suite/unicollege-erp": {
+      "id": "01-Kenya-B2B-Suite/unicollege-erp",
+      "category": "01-Kenya-B2B-Suite",
+      "slug": "unicollege-erp",
+      "realDir": "/home/administrator/kenya-b2b-suite-catalog/engines/unicollege-erp",
+      "testPort": 4169,
+      "prodPort": 8500,
+      "healthPath": "/health",
+      "lastTestStatus": "passed",
+      "lastTestedAt": "2026-12-26T09:12:04.370Z",
+      "envVars": {
+        "test": {},
+        "prod": {
+          "PORT": "8500"
+        }
+      },
+      "catalog": {
+        "title": "UniCollege ERP",
+        "summary": "Academic & finance ERP with KUCCPS/HELB fee ledgers, semester unit registration, exam transcript GPA engine, and hostel bed allocation.",
+        "priceKes": 125000,
+        "monthlyKes": 15000,
+        "buyer": "TVET Institutes, Private Colleges, Universities & Technical Training Academies",
+        "hotChannels": [
+          "Direct Enterprise Sales",
+          "NEXUS FORGE Portal"
+        ],
+        "hotBadge": "INSTITUTIONAL FLAGSHIP",
+        "deployTarget": "Self-Hosted Node.js / VPS / Docker",
+        "completionPct": 100,
+        "marketStatus": "ready"
+      }
+    },
+    "01-Kenya-B2B-Suite/coffeetea-factory": {
+      "id": "01-Kenya-B2B-Suite/coffeetea-factory",
+      "category": "01-Kenya-B2B-Suite",
+      "slug": "coffeetea-factory",
+      "realDir": "/home/administrator/kenya-b2b-suite-catalog/engines/coffeetea-factory",
+      "testPort": 4170,
+      "prodPort": 8600,
+      "healthPath": "/health",
+      "lastTestStatus": "passed",
+      "lastTestedAt": "2026-12-26T09:12:04.370Z",
+      "envVars": {
+        "test": {},
+        "prod": {
+          "PORT": "8600"
+        }
+      },
+      "catalog": {
+        "title": "CoffeeTea Factory ERP",
+        "summary": "Factory processing & farmer payout ERP for cherry/green-leaf weighing tickets, wet/dry mill batches, auction settlements, and second-payment bonuses.",
+        "priceKes": 135000,
+        "monthlyKes": 16500,
+        "buyer": "Coffee Cooperative Societies, KTDA/Private Tea Factories & Export Mills",
+        "hotChannels": [
+          "Direct Enterprise Sales",
+          "NEXUS FORGE Portal"
+        ],
+        "hotBadge": "INSTITUTIONAL FLAGSHIP",
+        "deployTarget": "Self-Hosted Node.js / VPS / Docker",
+        "completionPct": 100,
+        "marketStatus": "ready"
       }
     }
   },

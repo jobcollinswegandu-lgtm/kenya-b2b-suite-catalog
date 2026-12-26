@@ -1,24 +1,57 @@
 import http from 'node:http';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkLicense } from './license-guard.js';
 import { createStore } from './store.js';
+import { checkLicense } from './license-guard.js';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const BASE_DIR = path.resolve(__dirname, '..');
-const PORT = Number(process.env.PORT || 7800);
-const DATA_FILE = process.env.DATA_FILE || path.join(BASE_DIR, 'data', 'ledger.json');
-const store = createStore(DATA_FILE, [{"id":"GRD-001","member":"Westlands Office Park (18 Guards)","type":"24/7 Guarding + Dog Unit","amount":520000,"ref":"INV-2026-312","status":"BILLED","createdAt":"2026-12-26"}]);
-const HTML = "<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>GuardPatrol KE</title><style>:root{--bg:#090d16;--card:#111827;--border:#1f2937;--accent:#10b981;--text:#f3f4f6;--muted:#9ca3af}*{box-sizing:border-box;font-family:system-ui,sans-serif}body{margin:0;background:var(--bg);color:var(--text);padding:24px}.wrap{max-width:1100px;margin:0 auto}header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:20px}.badge{background:#064e3b;color:#6ee7b7;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:20px}.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px}.kpi{font-size:26px;font-weight:700;color:var(--accent);margin-top:6px}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:20px}input{background:#030712;border:1px solid var(--border);color:var(--text);padding:10px 12px;border-radius:8px}button,.btn{background:var(--accent);color:#032e22;border:none;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}.btn-sec{background:#1f2937;color:var(--text)}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border)}th{color:var(--muted);font-size:12px;text-transform:uppercase}</style></head><body><div class=\"wrap\"><header><div><span class=\"badge\">PRIVATE SECURITY & GUARDING ERP</span><h1 style=\"margin:8px 0 4px\">GuardPatrol KE</h1><div style=\"color:var(--muted);font-size:14px\">PSRA guard deployment rosters, shift attendance, equipment handovers, and client site billing.</div></div><div style=\"display:flex;gap:8px\"><a class=\"btn btn-sec\" href=\"/manual\">Manual</a><a class=\"btn\" href=\"/api/export/csv\">Export CSV</a></div></header><div class=\"grid\"><div class=\"card\"><div style=\"color:var(--muted);font-size:13px\">Guarding Contracts (KES)</div><div class=\"kpi\" id=\"totalKes\">KES 0</div></div><div class=\"card\"><div style=\"color:var(--muted);font-size:13px\">Records</div><div class=\"kpi\" id=\"recCount\">0</div></div><div class=\"card\"><div style=\"color:var(--muted);font-size:13px\">License</div><div class=\"kpi\" id=\"licStatus\" style=\"font-size:18px;padding-top:6px\">ACTIVE</div></div></div><div class=\"card\" style=\"margin-bottom:20px\"><h3 style=\"margin-top:0\">New Entry</h3><form id=\"entryForm\"><input name=\"member\" type=\"text\" placeholder=\"Westlands Park (18 Guards)\" required /><input name=\"type\" type=\"text\" placeholder=\"24/7 Manned Guarding\" required /><input name=\"amount\" type=\"number\" placeholder=\"486000\" required /><input name=\"ref\" type=\"text\" placeholder=\"INV-2026-312\" required /><button type=\"submit\">+ Record</button></form></div><div class=\"card\"><h3 style=\"margin-top:0\">Client Site Roster Ledger</h3><table><thead><tr><th>ID</th><th>Client Site & Guards</th><th>Contract Tier</th><th>Amount (KES)</th><th>Ref</th><th>Date</th></tr></thead><tbody id=\"rows\"></tbody></table></div></div><script>async function load(){const d=await(await fetch(\"/api/state\")).json();document.getElementById(\"totalKes\").textContent=\"KES \"+d.records.reduce((s,r)=>s+Number(r.amount||0),0).toLocaleString();document.getElementById(\"recCount\").textContent=d.records.length;document.getElementById(\"licStatus\").textContent=d.license.mode||d.license.tier||\"VALID\";document.getElementById(\"rows\").innerHTML=d.records.map(r=>\"<tr><td>\"+r.id+\"</td><td><b>\"+r.member+\"</b></td><td>\"+r.type+\"</td><td>KES \"+Number(r.amount).toLocaleString()+\"</td><td>\"+r.ref+\"</td><td>\"+r.createdAt+\"</td></tr>\").join(\"\")}document.getElementById(\"entryForm\").addEventListener(\"submit\",async e=>{e.preventDefault();await fetch(\"/api/records\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify(Object.fromEntries(new FormData(e.target).entries()))});e.target.reset();load()});load();</script></body></html>";
-const MANUAL = "<!doctype html><html><body style=\"font-family:system-ui;max-width:760px;margin:40px auto\"><h1>GuardPatrol KE Manual</h1><p><b>Buyers:</b> PSRA-Licensed Security & Guarding Companies</p><p><b>License:</b> KES 44,000 (Self-Hosted) / KES 7,500/mo</p><ol><li>Register PSRA guards.</li><li>Track daily shift muster.</li><li>Export M-Pesa B2C payroll.</li></ol><a href=\"/\">Back</a></body></html>";
-export function createApp() {
-  return http.createServer((req, res) => {
-    const url = new URL(req.url, 'http://localhost');
-    if (url.pathname === '/health') { res.writeHead(200, { 'Content-Type': 'application/json' }); return res.end(JSON.stringify({ ok: true, app: "guardpatrol-ke", port: PORT })); }
-    if (url.pathname === '/api/state' && req.method === 'GET') { res.writeHead(200, { 'Content-Type': 'application/json' }); return res.end(JSON.stringify({ app: "GuardPatrol KE", license: checkLicense(BASE_DIR), records: store.getAll() })); }
-    if (url.pathname === '/api/records' && req.method === 'POST') { let b = ''; req.on('data', c => b += c); req.on('end', () => { const rec = store.add(JSON.parse(b || '{}')); res.writeHead(201, { 'Content-Type': 'application/json' }); res.end(JSON.stringify({ ok: true, record: rec })); }); return; }
-    if (url.pathname === '/api/export/csv') { const rows = store.getAll(); const csv = ['ID,Entity,Description,Amount_KES,Ref,Status,Date', ...rows.map(r => [r.id, JSON.stringify(r.member), JSON.stringify(r.type), r.amount, JSON.stringify(r.ref), r.status, r.createdAt].join(','))].join(String.fromCharCode(10)); res.writeHead(200, { 'Content-Type': 'text/csv', 'Content-Disposition': 'attachment; filename=export.csv' }); return res.end(csv); }
-    if (url.pathname === '/manual') { res.writeHead(200, { 'Content-Type': 'text/html' }); return res.end(MANUAL); }
-    res.writeHead(200, { 'Content-Type': 'text/html' }); res.end(HTML);
+const PORT = Number(process.env.PORT || 5000);
+const store = createStore(path.join(BASE_DIR, 'data'));
+const indexHtml = fs.readFileSync(path.join(BASE_DIR, 'public/index.html'), 'utf8');
+function parseBody(req) {
+  return new Promise((resolve) => {
+    let raw = '';
+    req.on('data', chunk => { raw += chunk; });
+    req.on('end', () => {
+      try { resolve(raw ? JSON.parse(raw) : {}); } catch { resolve({}); }
+    });
   });
 }
-if (process.argv[1] === fileURLToPath(import.meta.url)) createApp().listen(PORT, '0.0.0.0', () => console.log("GuardPatrol KE:" + PORT));
+export function createAppServer() {
+  return http.createServer(async (req, res) => {
+    const url = new URL(req.url, 'http://localhost');
+    const license = checkLicense(BASE_DIR);
+    if (req.method === 'GET' && url.pathname === '/health') {
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ ok: true, engine: "guardpatrol-ke", port: PORT, license }));
+    }
+    if (req.method === 'GET' && url.pathname === '/api/state') {
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ ...store.getState(), license }));
+    }
+    if (req.method === 'POST' && url.pathname === '/api/records') {
+      const body = await parseBody(req);
+      const created = store.addRecord(body);
+      res.writeHead(201, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ ok: true, record: created }));
+    }
+    if (req.method === 'POST' && url.pathname === '/api/mpesa/c2b-callback') {
+      const body = await parseBody(req);
+      const settled = store.recordMpesaCallback(body);
+      res.writeHead(200, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ ResultCode: 0, ResultDesc: 'Accepted', settled }));
+    }
+    if (req.method === 'GET' && url.pathname === '/api/export/csv') {
+      res.writeHead(200, { 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename="guardpatrol-ke-audit-export.csv"' });
+      return res.end(store.toCsv());
+    }
+    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+    res.end(indexHtml);
+  });
+}
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  createAppServer().listen(PORT, () => {
+    console.log("Guardpatrol KE" + ' running on http://localhost:' + PORT);
+  });
+}

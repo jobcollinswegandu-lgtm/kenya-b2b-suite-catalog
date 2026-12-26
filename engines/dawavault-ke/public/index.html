@@ -1,113 +1,52 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <title>DawaVault KE — PPB Batch & eTIMS Pharmacy POS</title>
-  <style>
-    body { font-family: system-ui, sans-serif; background: #120c18; color: #f5f3ff; margin: 0; padding: 24px; }
-    header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #31104f; padding-bottom: 16px; margin-bottom: 24px; }
-    .badge { background: #a855f7; color: #1d1b4b; padding: 4px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 24px; }
-    .card { background: #1b1325; border: 1px solid #3b0764; border-radius: 10px; padding: 16px; }
-    .card h3 { margin: 0 0 8px; font-size: 12px; color: #d8b4fe; text-transform: uppercase; }
-    .card .val { font-size: 24px; font-weight: 700; }
-    .danger { color: #f87171; } .ok { color: #34d399; }
-    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
-    th, td { text-align: left; padding: 10px; border-bottom: 1px solid #31104f; }
-    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-    input, select, button { padding: 8px 10px; border-radius: 6px; border: 1px solid #4b1663; background: #261434; color: #fff; margin: 4px 0; width: 100%; box-sizing: border-box; }
-    button { background: #9333ea; border: none; font-weight: 600; cursor: pointer; margin-top: 8px; }
-    a.btn { background: #0d9488; color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; }
-  </style>
-</head>
-<body>
-  <header>
-    <div>
-      <h1 style="margin:0;">DawaVault KE <span class="badge">PORT 5700 • LIVE</span></h1>
-      <small style="color:#d8b4fe;">PPB FEFO Batch Compliance, Controlled-Drug Log & KRA eTIMS Pharmacy POS</small>
-    </div>
-    <a class="btn" href="/api/export/etims.csv">Export eTIMS Ledger CSV</a>
-  </header>
 
-  <div class="grid" id="kpis"></div>
+Dawavault KE — Institutional Kenya B2B Flagship
 
-  <div class="cols">
-    <div class="card">
-      <h2 style="margin-top:0;font-size:16px;">Dispense & Issue eTIMS Receipt</h2>
-      <form id="saleForm">
-        <select name="batchId" id="batchSelect"></select>
-        <input name="qty" type="number" placeholder="Quantity (Packs/Units)" required />
-        <select name="paymentMethod">
-          <option value="MPESA">M-Pesa Till / Paybill</option>
-          <option value="CASH">Cash</option>
-          <option value="SHA">SHA / Insurance Co-Pay</option>
-        </select>
-        <input name="paymentRef" placeholder="M-Pesa Ref / SHA Claim No" />
-        <input name="prescriberReg" placeholder="Prescriber Reg No (required for Controlled)" />
-        <input name="patientName" placeholder="Patient Name (or Walk-in)" />
-        <button type="submit">Dispense & Log eTIMS</button>
-      </form>
-      <div id="saleErr" class="danger" style="margin-top:8px;font-size:13px;"></div>
-    </div>
+body{font-family:system-ui,-apple-system,sans-serif;background:#0b1120;color:#f8fafc;margin:0;padding:24px}
+.wrap{max-width:1080px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid #1e293b;padding-bottom:16px}
+.badge{background:#14532d;color:#4ade80;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:20px 0}
+.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:16px}
+.kpi{font-size:26px;font-weight:800;color:#38bdf8;margin-top:6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+input,button{background:#0f172a;border:1px solid #334155;color:#f8fafc;padding:10px 12px;border-radius:8px;font-size:14px}
+button{background:#2563eb;border:none;font-weight:600;cursor:pointer}
+button.sec{background:#059669}
+table{width:100%;border-collapse:collapse;background:#111827;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:12px;border-bottom:1px solid #1f2937;font-size:14px}
+th{color:#94a3b8;font-size:12px;text-transform:uppercase}
 
-    <div class="card">
-      <h2 style="margin-top:0;font-size:16px;">Receive Stock Batch (FEFO)</h2>
-      <form id="batchForm">
-        <input name="drugName" placeholder="Drug / Product Name" required />
-        <input name="batchNo" placeholder="Manufacturer Batch No" required />
-        <input name="expiryDate" type="date" required />
-        <input name="qtyInStock" type="number" placeholder="Quantity Received" required />
-        <input name="unitPriceKes" type="number" placeholder="Selling Price (KES)" required />
-        <select name="controlled">
-          <option value="false">OTC / Unrestricted</option>
-          <option value="true">PPB Prescription / Controlled</option>
-        </select>
-        <button type="submit">Add to Inventory</button>
-      </form>
-    </div>
-  </div>
+Dawavault KESelf-hosted Kenyan B2B operations, M-Pesa Daraja reconciliation & KRA eTIMS-ready ledger for Dawavault KE.
+ACTIVEExport Audit CSV
 
-  <div class="card" style="margin-top:20px;">
-    <h2 style="margin-top:0;font-size:16px;">FEFO Stock Batches & PPB Expiry Watch</h2>
-    <table>
-      <thead><tr><th>Batch</th><th>Drug</th><th>Expiry Date</th><th>Stock</th><th>Price</th><th>Control</th></tr></thead>
-      <tbody id="batchRows"></tbody>
-    </table>
-  </div>
+Gross Reconciled Volume (KES)KES 0
+Active Ledger Entries0
+M-Pesa Daraja C2B / STKREADY
 
-  <script>
-    async function load() {
-      const res = await fetch("/api/state");
-      const data = await res.json();
-      const s = data.summary;
-      document.getElementById("kpis").innerHTML =
-        "<div class=card><h3>Active Batches</h3><div class=val>" + s.activeBatches + " Batches</div></div>" +
-        "<div class=card><h3>POS Revenue</h3><div class='val ok'>KES " + s.totalSalesKes.toLocaleString() + "</div></div>" +
-        "<div class=card><h3>eTIMS VAT Collected</h3><div class=val>KES " + s.totalVatKes.toLocaleString() + "</div></div>" +
-        "<div class=card><h3>60-Day Expiry Watch</h3><div class='val " + (s.expiryAlertsCount > 0 ? "danger" : "ok") + "'>" + s.expiryAlertsCount + " Flagged</div></div>";
-      document.getElementById("batchSelect").innerHTML = data.batches.map(b =>
-        "<option value='" + b.id + "'>" + b.drugName + " [" + b.batchNo + "] (Qty: " + b.qtyInStock + ")</option>"
-      ).join("");
-      document.getElementById("batchRows").innerHTML = data.batches.map(b =>
-        "<tr><td><strong>" + b.batchNo + "</strong></td><td>" + b.drugName + "</td><td>" + b.expiryDate + "</td><td>" + b.qtyInStock + "</td><td>KES " + b.unitPriceKes + "</td><td>" + (b.controlled ? "PPB Rx" : "OTC") + "</td></tr>"
-      ).join("");
-    }
-    document.getElementById("saleForm").onsubmit = async (e) => {
-      e.preventDefault();
-      document.getElementById("saleErr").textContent = "";
-      const body = Object.fromEntries(new FormData(e.target));
-      const res = await fetch("/api/sales", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-      if (!res.ok) { const j = await res.json(); document.getElementById("saleErr").textContent = j.error; return; }
-      e.target.reset(); load();
-    };
-    document.getElementById("batchForm").onsubmit = async (e) => {
-      e.preventDefault();
-      const body = Object.fromEntries(new FormData(e.target));
-      await fetch("/api/batches", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-      e.target.reset(); load();
-    };
-    new EventSource("/api/events").addEventListener("update", load);
-    load();
-  </script>
-</body>
-</html>
+Post New Operational Entry
+
+
+
+
+Post Entry
+Simulate M-Pesa C2B
+
+IDReferenceWorkflow TypeAmount (KES)StatusAudit Trail
+
+async function load(){
+  const res = await fetch("/api/state"); const data = await res.json();
+  document.getElementById("totalKes").textContent = "KES " + Number(data.totalKes || 0).toLocaleString();
+  document.getElementById("recCount").textContent = data.count;
+  document.getElementById("licBadge").textContent = data.license?.tier || data.license?.mode || "ACTIVE";
+  document.getElementById("tbody").innerHTML = data.records.map(r => ""+r.id+""+r.ref+""+r.type+""+Number(r.amount).toLocaleString()+""+r.status+""+r.meta+"").join("");
+}
+document.getElementById("entryForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  await fetch("/api/records", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ ref: document.getElementById("ref").value, type: document.getElementById("type").value, amount: Number(document.getElementById("amount").value) }) });
+  e.target.reset(); load();
+});
+document.getElementById("simMpesa").addEventListener("click", async () => {
+  await fetch("/api/mpesa/c2b-callback", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ TransAmount: 15000, MSISDN: "254712345678", BillRefNumber: "INST-" + Math.floor(100 + Math.random()*899) }) });
+  load();
+});
+load();

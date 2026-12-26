@@ -1,0 +1,52 @@
+
+Eventtenthire KE — Institutional Kenya B2B Flagship
+
+body{font-family:system-ui,-apple-system,sans-serif;background:#0b1120;color:#f8fafc;margin:0;padding:24px}
+.wrap{max-width:1080px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid #1e293b;padding-bottom:16px}
+.badge{background:#14532d;color:#4ade80;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:20px 0}
+.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:16px}
+.kpi{font-size:26px;font-weight:800;color:#38bdf8;margin-top:6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+input,button{background:#0f172a;border:1px solid #334155;color:#f8fafc;padding:10px 12px;border-radius:8px;font-size:14px}
+button{background:#2563eb;border:none;font-weight:600;cursor:pointer}
+button.sec{background:#059669}
+table{width:100%;border-collapse:collapse;background:#111827;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:12px;border-bottom:1px solid #1f2937;font-size:14px}
+th{color:#94a3b8;font-size:12px;text-transform:uppercase}
+
+Eventtenthire KESelf-hosted Kenyan B2B operations, M-Pesa Daraja reconciliation & KRA eTIMS-ready ledger for Eventtenthire KE.
+ACTIVEExport Audit CSV
+
+Gross Reconciled Volume (KES)KES 0
+Active Ledger Entries0
+M-Pesa Daraja C2B / STKREADY
+
+Post New Operational Entry
+
+
+
+
+Post Entry
+Simulate M-Pesa C2B
+
+IDReferenceWorkflow TypeAmount (KES)StatusAudit Trail
+
+async function load(){
+  const res = await fetch("/api/state"); const data = await res.json();
+  document.getElementById("totalKes").textContent = "KES " + Number(data.totalKes || 0).toLocaleString();
+  document.getElementById("recCount").textContent = data.count;
+  document.getElementById("licBadge").textContent = data.license?.tier || data.license?.mode || "ACTIVE";
+  document.getElementById("tbody").innerHTML = data.records.map(r => ""+r.id+""+r.ref+""+r.type+""+Number(r.amount).toLocaleString()+""+r.status+""+r.meta+"").join("");
+}
+document.getElementById("entryForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  await fetch("/api/records", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ ref: document.getElementById("ref").value, type: document.getElementById("type").value, amount: Number(document.getElementById("amount").value) }) });
+  e.target.reset(); load();
+});
+document.getElementById("simMpesa").addEventListener("click", async () => {
+  await fetch("/api/mpesa/c2b-callback", { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ TransAmount: 15000, MSISDN: "254712345678", BillRefNumber: "INST-" + Math.floor(100 + Math.random()*899) }) });
+  load();
+});
+load();

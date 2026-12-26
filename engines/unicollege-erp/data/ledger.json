@@ -1,0 +1,53 @@
+{
+  "records": [
+    {
+      "id": "MPESA-RKL6323205",
+      "ref": "TEST-MPESA (254700000000)",
+      "type": "M-Pesa Daraja C2B Instant Settlement",
+      "amount": 10000,
+      "status": "RECONCILED",
+      "meta": "Daraja Callback RKL6323205"
+    },
+    {
+      "id": "UNI-1004",
+      "ref": "TEST-001",
+      "type": "Institutional Audit",
+      "amount": 25000,
+      "status": "POSTED",
+      "meta": "M-Pesa Daraja C2B / eTIMS Synced • 2026-12-26"
+    },
+    {
+      "id": "UNI-3001",
+      "ref": "REG/ICT/2026/089 • Brian Mwangi",
+      "type": "Semester II Tuition + Exam Fee",
+      "amount": 42000,
+      "status": "CLEARED",
+      "meta": "HELB Upkeep + M-Pesa Paybill 522522 • Exam Card Unlocked"
+    },
+    {
+      "id": "UNI-3002",
+      "ref": "REG/NUR/2026/114 • Mercy Chebet",
+      "type": "Hostel Block C Bed + Lab Practicals",
+      "amount": 18500,
+      "status": "PARTIAL",
+      "meta": "Balance KES 4,500 • GPA 3.74 (First Class Standing)"
+    },
+    {
+      "id": "UNI-3003",
+      "ref": "REG/ENG/2026/041 • Kevin Otieno",
+      "type": "TVET CDACC Assessment & Attachment",
+      "amount": 15200,
+      "status": "CLEARED",
+      "meta": "KUCCPS Capitation Reconciled"
+    }
+  ],
+  "mpesaHooks": [
+    {
+      "transId": "RKL6323205",
+      "amount": 10000,
+      "msisdn": "254700000000",
+      "accountRef": "TEST-MPESA",
+      "receivedAt": "2026-12-26T09:12:03.205Z"
+    }
+  ]
+}

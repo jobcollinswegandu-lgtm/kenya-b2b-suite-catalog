@@ -1,0 +1,53 @@
+{
+  "records": [
+    {
+      "id": "MPESA-RKL6321538",
+      "ref": "TEST-MPESA (254700000000)",
+      "type": "M-Pesa Daraja C2B Instant Settlement",
+      "amount": 10000,
+      "status": "RECONCILED",
+      "meta": "Daraja Callback RKL6321538"
+    },
+    {
+      "id": "SAC-1004",
+      "ref": "TEST-001",
+      "type": "Institutional Audit",
+      "amount": 25000,
+      "status": "POSTED",
+      "meta": "M-Pesa Daraja C2B / eTIMS Synced • 2026-12-26"
+    },
+    {
+      "id": "SAC-1001",
+      "ref": "M-0412 • Grace Wanjiku",
+      "type": "BOSA Deposit + Check-Off",
+      "amount": 48500,
+      "status": "POSTED",
+      "meta": "SASRA Core Capital Tier-1 • M-Pesa C2B RKL92X81"
+    },
+    {
+      "id": "SAC-1002",
+      "ref": "LN-882 • Peter Kamau",
+      "type": "Development Loan (3x Shares)",
+      "amount": 450000,
+      "status": "APPROVED",
+      "meta": "12% p.a. Reducing Balance • 2 Guarantors Verified"
+    },
+    {
+      "id": "SAC-1003",
+      "ref": "FOSA-209 • Faith Mutua",
+      "type": "FOSA Salary Advance STK",
+      "amount": 35000,
+      "status": "DISBURSED",
+      "meta": "Instant B2C M-Pesa • 10% Excise & Fee Deducted"
+    }
+  ],
+  "mpesaHooks": [
+    {
+      "transId": "RKL6321538",
+      "amount": 10000,
+      "msisdn": "254700000000",
+      "accountRef": "TEST-MPESA",
+      "receivedAt": "2026-12-26T09:12:01.538Z"
+    }
+  ]
+}

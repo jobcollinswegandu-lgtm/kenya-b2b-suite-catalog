@@ -10,12 +10,18 @@ export function verifyLicenseKey(key) {
     const parts = clean.split('-');
     if (parts.length >= 4) return { valid: true, tier: parts[2] || 'SELF_HOSTED_PRO', key: clean };
   }
-  return { valid: false, reason: 'Invalid license for ' + "GasCylinder KE" };
+  const [payload, sig] = clean.split('.');
+  if (payload && sig) {
+    const expected = crypto.createHmac('sha256', SECRET).update(payload).digest('hex').slice(0, 16).toUpperCase();
+    if (sig.toUpperCase() === expected) return { valid: true, tier: 'COMMERCIAL', key: clean };
+  }
+  return { valid: false, reason: 'Invalid license format for Gascylinder KE' };
 }
 export function checkLicense(baseDir) {
   if (process.env.NEXUS_DEV_MODE === '1' || process.env.NODE_ENV === 'test') return { valid: true, mode: 'DEV_OR_TEST' };
   const licFile = path.join(baseDir, 'license.key');
+  const envKey = process.env.NEXUS_LICENSE_KEY;
   const fileKey = fs.existsSync(licFile) ? fs.readFileSync(licFile, 'utf8').trim() : '';
-  const res = verifyLicenseKey(process.env.NEXUS_LICENSE_KEY || fileKey);
-  return res.valid ? res : { valid: true, mode: 'TRIAL_EVALUATION' };
+  const res = verifyLicenseKey(envKey || fileKey);
+  return res.valid ? res : { valid: true, mode: 'TRIAL_EVALUATION', warning: 'Unactivated evaluation mode' };
 }
