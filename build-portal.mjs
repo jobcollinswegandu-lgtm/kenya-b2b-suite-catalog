@@ -45,7 +45,7 @@ const html = `<!doctype html>
     <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:14px 0;padding:12px;background:#0f172a;border:1px solid #1e293b;border-radius:10px;">
     <input id="searchBox" oninput="filterCards()" placeholder="Search products (M-Pesa, KRA eTIMS, ERP, Sacco, POS)..." style="flex:1;min-width:240px;padding:8px 12px;border-radius:6px;border:1px solid #334155;background:#020617;color:#f8fafc;" />
     <div id="auditBadge" style="font-size:.85rem;color:#38bdf8;font-weight:600;">Auditing suite...</div>
-    <button type="button" onclick="backupSuite()" style="padding:8px 12px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;">Snapshot Suite</button>
+    <button type="button" onclick="backupSuite()" style="padding:8px 12px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;">Snapshot Suite</button><a href="/releases/SHA256SUMS.txt" target="_blank" style="padding:8px 12px;border-radius:6px;border:1px solid #334155;background:#020617;color:#34d399;text-decoration:none;font-size:.85rem;">SHA256 Manifest</a>
   </div>
   <div id="grid" class="grid"></div>
     <div class="lic-box">
@@ -77,7 +77,7 @@ const html = `<!doctype html>
           h("div", "",
             h("div", 'class="top"', h("span", 'class="cat"', p.category) + h("span", 'class="st ' + (p.online ? "ON" : "OFF") + '"', p.online ? "● LIVE :" + p.port : "○ STANDBY :" + p.port)) +
             h("h3", "", p.name) +
-            h("p", "", p.summary) + h("div", "style=\"font-size:.78rem;margin:6px 0;display:flex;gap:10px;\"", "<a href=\"["https:/","github.com","jobcollinswegandu-lgtm",p.slug].join("/") + " + "\" target=\"_blank\" style=\"color:#38bdf8;\">GitHub</a> · <a href=\"["https:/","gitlab.com","jobcollinswegandu",p.slug].join("/") + " + "\" target=\"_blank\" style=\"color:#fb923c;\">GitLab</a>")
+            h("p", "", p.summary) + h("div", "style=\"font-size:.78rem;margin:6px 0;display:flex;gap:10px;\"", "<a href=\"["https:/","github.com","jobcollinswegandu-lgtm",p.slug].join("/") + " + "\" target=\"_blank\" style=\"color:#38bdf8;\">GitHub</a> · <a href=\"["https:/","gitlab.com","jobcollinswegandu",p.slug].join("/") + " + "\" target=\"_blank\" style=\"color:#fb923c;\">GitLab</a> · <a href="/releases/" + p.slug + "-v1.1.0.tar.gz" style="color:#34d399;font-weight:600;">Download v1.1.0</a>")
           ) +
           h("div", "",
             h("div", 'class="price"', p.priceKes) +
