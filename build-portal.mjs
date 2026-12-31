@@ -102,7 +102,7 @@ const html = `<!doctype html>
           h("div", "",
             h("div", 'class="top"', h("span", 'class="cat"', p.category) + h("span", 'class="st ' + (p.online ? "ON" : "OFF") + '"', p.online ? "● LIVE :" + p.port : "○ STANDBY :" + p.port)) +
             h("h3", "", p.name) +
-            h("p", "", p.summary) + h("div", "style=\"font-size:.78rem;margin:6px 0;display:flex;gap:10px;\"", "<a href=\"["https:/","github.com","jobcollinswegandu-lgtm",p.slug].join("/") + " + "\" target=\"_blank\" style=\"color:#38bdf8;\">GitHub</a> · <a href=\"["https:/","gitlab.com","jobcollinswegandu",p.slug].join("/") + " + "\" target=\"_blank\" style=\"color:#fb923c;\">GitLab</a> · <a href="/releases/" + p.slug + "-v1.1.0.tar.gz" style="color:#34d399;font-weight:600;">Download v1.1.0</a>")
+            h("p", "", p.summary) + h("div", "style=\"font-size:.78rem;margin:6px 0;display:flex;gap:10px;\"", "<a href=\"["https:/","github.com","jobcollinswegandu-lgtm",p.slug].join("/") + " + "\" target=\"_blank\" style=\"color:#38bdf8;\">GitHub</a> · <a href=\"["https:/","gitlab.com","jobcollinswegandu",p.slug].join("/") + " + "\" target=\"_blank\" style=\"color:#fb923c;\">GitLab</a> · <a href="/releases/" + p.slug + "-v1.2.0.tar.gz" style="color:#34d399;font-weight:600;">Download v1.1.0</a>")
           ) +
           h("div", "",
             h("div", 'class="price"', p.priceKes) +

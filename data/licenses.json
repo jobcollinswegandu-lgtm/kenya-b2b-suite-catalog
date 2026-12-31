@@ -5,6 +5,24 @@
     "tier": "SELF_HOSTED_PRO",
     "expiresAt": "PERPETUAL",
     "licenseKey": "NXF-AFYACLINIC-KE-S2FoYXdhIEhlYWx0aCBDZW50cmV8YWZ5YWNsaW5pYy1rZXxTRUxGX0hPU1RFRF9QUk98UEVSUEVUVUFM.118C07E2273342F5",
+    "issuedAt": "2026-12-31T15:23:04.637Z",
+    "revoked": false
+  },
+  {
+    "clientName": "Kahawa Health Centre",
+    "productSlug": "afyaclinic-ke",
+    "tier": "SELF_HOSTED_PRO",
+    "expiresAt": "PERPETUAL",
+    "licenseKey": "NXF-AFYACLINIC-KE-S2FoYXdhIEhlYWx0aCBDZW50cmV8YWZ5YWNsaW5pYy1rZXxTRUxGX0hPU1RFRF9QUk98UEVSUEVUVUFM.118C07E2273342F5",
+    "issuedAt": "2026-12-31T15:19:35.614Z",
+    "revoked": false
+  },
+  {
+    "clientName": "Kahawa Health Centre",
+    "productSlug": "afyaclinic-ke",
+    "tier": "SELF_HOSTED_PRO",
+    "expiresAt": "PERPETUAL",
+    "licenseKey": "NXF-AFYACLINIC-KE-S2FoYXdhIEhlYWx0aCBDZW50cmV8YWZ5YWNsaW5pYy1rZXxTRUxGX0hPU1RFRF9QUk98UEVSUEVUVUFM.118C07E2273342F5",
     "issuedAt": "2026-12-31T12:06:59.595Z",
     "revoked": false
   }

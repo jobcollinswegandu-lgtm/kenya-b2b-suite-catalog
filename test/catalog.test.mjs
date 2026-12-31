@@ -47,7 +47,7 @@ test('HMAC License Key Generator issues & verifies valid keys and rejects tamper
 });
 
 test('Release bundles download cleanly', async () => {
-  for (const file of ['saccoroute-ke-v1.0.tar.gz', 'afyaclinic-ke-v1.0.tar.gz', 'agrosoko-erp-v1.0.tar.gz', 'install.sh']) {
+  for (const file of ['saccoroute-ke-v1.2.0.tar.gz', 'pesacore-ke-v1.2.0.tar.gz', 'agrosoko-erp-v1.2.0.tar.gz', 'install.sh']) {
     const res = await fetch(`${BASE}/releases/${file}`);
     assert.equal(res.status, 200, `Failed downloading ${file}`);
   }
