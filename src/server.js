@@ -553,6 +553,72 @@ const server = http.createServer(async (req, res) => {
     return res.end(JSON.stringify({ ok: true, backupDir: dest, filesCopied: copied, createdAt: new Date().toISOString() }));
   }
 
+  const ACTIVE_FLEET = global.__NEXUS_FLEET || (global.__NEXUS_FLEET = new Map());
+  const LICENSES_FILE = path.resolve('data/licenses.json');
+  const readLicenses = () => {
+    try { return JSON.parse(fs.readFileSync(LICENSES_FILE, 'utf8')); } catch { return []; }
+  };
+  const writeLicenses = (list) => {
+    fs.mkdirSync(path.dirname(LICENSES_FILE), { recursive: true });
+    fs.writeFileSync(LICENSES_FILE, JSON.stringify(list, null, 2));
+  };
+
+  if (req.method === 'GET' && url.pathname === '/api/licenses') {
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify({ licenses: readLicenses() }));
+  }
+
+  if (req.method === 'POST' && url.pathname === '/api/license/revoke') {
+    let body = '';
+    req.on('data', (c) => body += c);
+    req.on('end', () => {
+      try {
+        const { licenseKey } = JSON.parse(body);
+        const list = readLicenses().map((item) => item.licenseKey === licenseKey ? { ...item, revoked: true, revokedAt: new Date().toISOString() } : item);
+        writeLicenses(list);
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: true }));
+      } catch {
+        res.writeHead(400, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ error: 'Invalid request' }));
+      }
+    });
+    return;
+  }
+
+  if (req.method === 'GET' && url.pathname === '/api/fleet/status') {
+    const running = [];
+    for (const [slug, info] of ACTIVE_FLEET.entries()) {
+      running.push({ slug, pid: info.pid, port: info.port, startedAt: info.startedAt });
+    }
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify({ running }));
+  }
+
+  if (req.method === 'POST' && url.pathname.startsWith('/api/fleet/stop/')) {
+    const slug = url.pathname.split('/').pop();
+    const info = ACTIVE_FLEET.get(slug);
+    if (info && info.pid) {
+      try { process.kill(info.pid); } catch {}
+      ACTIVE_FLEET.delete(slug);
+    }
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify({ ok: true, stopped: slug }));
+  }
+
+  if (req.method === 'POST' && url.pathname === '/api/catalog/brochure') {
+    let md = `# NEXUS FORGE — Kenyan SME & Enterprise B2B Software Suite (v1.1.0)\n\n`;
+    md += `**${PRODUCTS.length} Production-Ready Zero-Dependency Node.js 22+ & SQLite Commercial Engines**\n\n`;
+    md += `| # | Product | Category | Port | Summary | Release Package |\n|---|---|---|---|---|---|\n`;
+    PRODUCTS.forEach((p, i) => {
+      const sum = String(p.summary || '').replace(/\|/g, '-').replace(/\n/g, ' ');
+      md += `| ${i + 1} | **${p.name}** (\`${p.slug}\`) | ${p.category} | :${p.port} | ${sum} | \`${p.slug}-v1.1.0.tar.gz\` |\n`;
+    });
+    fs.writeFileSync(path.resolve('CATALOG-BROCHURE.md'), md);
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify({ ok: true, count: PRODUCTS.length }));
+  }
+
   if (req.method === 'GET' && url.pathname === '/api/catalog') {
     const products = await Promise.all(PRODUCTS.map(async (p) => {
       const archivePath = path.resolve('releases', p.archive);
@@ -573,6 +639,7 @@ const server = http.createServer(async (req, res) => {
     const already = await checkOnline(prod.port);
     if (!already && fs.existsSync(prod.dir)) {
       const child = spawn('node', ['src/server.js'], { cwd: prod.dir, detached: true, stdio: 'ignore' });
+      ACTIVE_FLEET.set(slug, { pid: child.pid, port: prod.port, startedAt: new Date().toISOString() });
       child.unref();
       await new Promise((r) => setTimeout(r, 450));
     }
@@ -593,6 +660,9 @@ const server = http.createServer(async (req, res) => {
           expiresAt: expiresAt || 'PERPETUAL'
         });
         res.writeHead(200, { 'Content-Type': 'application/json' });
+        const list = readLicenses();
+        list.unshift({ clientName: clientName || 'Nairobi Enterprise Client', productSlug: productSlug || 'pesacore-ke', tier: tier || 'SELF_HOSTED_PRO', expiresAt: expiresAt || 'PERPETUAL', licenseKey, issuedAt: new Date().toISOString(), revoked: false });
+        writeLicenses(list);
         res.end(JSON.stringify({ ok: true, licenseKey }));
       } catch {
         res.writeHead(400, { 'Content-Type': 'application/json' });
@@ -609,7 +679,10 @@ const server = http.createServer(async (req, res) => {
       try {
         const { licenseKey } = JSON.parse(body);
         res.writeHead(200, { 'Content-Type': 'application/json' });
-        res.end(JSON.stringify(verifyLicense(licenseKey || '')));
+        const resCheck = verifyLicense(licenseKey || '');
+        const isRevoked = readLicenses().some((x) => x.licenseKey === licenseKey && x.revoked);
+        if (isRevoked) return res.end(JSON.stringify({ valid: false, reason: 'REVOKED' }));
+        res.end(JSON.stringify(resCheck));
       } catch {
         res.writeHead(400, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({ valid: false }));
