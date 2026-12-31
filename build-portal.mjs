@@ -48,6 +48,31 @@ const html = `<!doctype html>
     <button type="button" onclick="backupSuite()" style="padding:8px 12px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;">Snapshot Suite</button><a href="/releases/SHA256SUMS.txt" target="_blank" style="padding:8px 12px;border-radius:6px;border:1px solid #334155;background:#020617;color:#34d399;text-decoration:none;font-size:.85rem;">SHA256 Manifest</a>
   </div>
   <div id="grid" class="grid"></div>
+
+<section style="margin:18px 0;padding:16px;background:#0f172a;border:1px solid #1e293b;border-radius:10px;">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+    <h2 style="margin:0;font-size:1.05rem;color:#f8fafc;">Issued Client Licenses &amp; Revocation Control</h2>
+    <button type="button" onclick="loadLicenses()" style="padding:6px 12px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#38bdf8;cursor:pointer;font-size:.8rem;">Refresh Ledger</button>
+  </div>
+  <div style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;font-size:.82rem;color:#cbd5e1;">
+      <thead>
+        <tr style="border-bottom:1px solid #1e293b;text-align:left;color:#94a3b8;">
+          <th style="padding:8px;">Client</th>
+          <th style="padding:8px;">Product</th>
+          <th style="padding:8px;">Tier</th>
+          <th style="padding:8px;">License Key</th>
+          <th style="padding:8px;">Status</th>
+          <th style="padding:8px;">Actions</th>
+        </tr>
+      </thead>
+      <tbody id="licenseLedgerBody">
+        <tr><td colspan="6" style="padding:10px;color:#64748b;">Loading issued licenses...</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
     <div class="lic-box">
       <div style="display:flex;justify-content:space-between;align-items:center;">
         <h3 style="margin:0;">Commercial HMAC-SHA256 License Key Issuer</h3>
@@ -142,6 +167,41 @@ const html = `<!doctype html>
   }
   render();
   loadAudit();
+
+  async function loadLicenses() {
+    try {
+      const r = await fetch("/api/licenses");
+      const d = await r.json();
+      const tbody = document.getElementById("licenseLedgerBody");
+      const list = d.licenses || [];
+      if (!list.length) {
+        tbody.innerHTML = "<tr><td colspan=\"6\" style=\"padding:10px;color:#64748b;\">No licenses issued yet. Use the form above to mint your first client key.</td></tr>";
+        return;
+      }
+      tbody.innerHTML = list.map((item) => {
+        const badge = item.revoked
+          ? "<span style=\"color:#f87171;font-weight:600;\">REVOKED</span>"
+          : "<span style=\"color:#34d399;font-weight:600;\">ACTIVE</span>";
+        const revokeBtn = item.revoked
+          ? ""
+          : "<button type=\"button\" onclick=\"revokeLicense('" + item.licenseKey + "')\" style=\"margin-left:6px;padding:4px 8px;border-radius:4px;border:1px solid #991b1b;background:#7f1d1d;color:#fecaca;cursor:pointer;\">Revoke</button>";
+        return "<tr style=\"border-bottom:1px solid #1e293b;\">" +
+          "<td style=\"padding:8px;\">" + item.clientName + "</td>" +
+          "<td style=\"padding:8px;\"><code>" + item.productSlug + "</code></td>" +
+          "<td style=\"padding:8px;\">" + item.tier + "</td>" +
+          "<td style=\"padding:8px;font-family:monospace;\">" + item.licenseKey.slice(0, 18) + "...</td>" +
+          "<td style=\"padding:8px;\">" + badge + "</td>" +
+          "<td style=\"padding:8px;\"><button type=\"button\" onclick=\"navigator.clipboard.writeText('" + item.licenseKey + "')\" style=\"padding:4px 8px;border-radius:4px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;\">Copy</button>" + revokeBtn + "</td>" +
+        "</tr>";
+      }).join("");
+    } catch {}
+  }
+  async function revokeLicense(licenseKey) {
+    await fetch("/api/license/revoke", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ licenseKey }) });
+    loadLicenses();
+  }
+  loadLicenses();
+  
     });
   </script>
 </body>
