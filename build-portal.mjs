@@ -132,6 +132,7 @@ const html = `<!doctype html>
       card.style.display = card.textContent.toLowerCase().includes(q) ? "" : "none";
     }
   }
+  async function stopApp(slug) { await fetch("/api/fleet/stop/" + slug, { method: "POST" }); setTimeout(render, 400); }
   async function backupSuite() {
     const r = await fetch("/api/suite/backup-all", { method: "POST" });
     if (r.ok) {
