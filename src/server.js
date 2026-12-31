@@ -513,6 +513,46 @@ const server = http.createServer(async (req, res) => {
     return res.end(fs.readFileSync(path.resolve('public/index.html')));
   }
 
+  if (req.method === 'GET' && url.pathname === '/api/suite/audit') {
+    const enginesDir = path.resolve('engines');
+    const engineSlugs = fs.existsSync(enginesDir)
+      ? fs.readdirSync(enginesDir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)
+      : [];
+    const results = engineSlugs.map((slug) => {
+      const dir = path.join(enginesDir, slug);
+      const hasPkg = fs.existsSync(path.join(dir, 'package.json'));
+      const hasSrc = fs.existsSync(path.join(dir, 'src'));
+      const hasTests = fs.existsSync(path.join(dir, 'tests')) || fs.existsSync(path.join(dir, 'test'));
+      return { slug, ready: hasPkg && hasSrc && hasTests, hasPkg, hasSrc, hasTests };
+    });
+    const readyCount = results.filter((r) => r.ready).length;
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify({
+      totalEngines: results.length,
+      readyCount,
+      scorePct: results.length ? Math.round((readyCount / results.length) * 100) : 100,
+      auditedAt: new Date().toISOString(),
+      engines: results
+    }));
+  }
+
+  if (req.method === 'POST' && url.pathname === '/api/suite/backup-all') {
+    const stamp = new Date().toISOString().replace(/[:.]/g, '-');
+    const dest = path.resolve('backups', `nexus-snapshot-${stamp}`);
+    fs.mkdirSync(dest, { recursive: true });
+    const files = ['control-hub.json', 'bundles.json', 'master-47-demo-keys.csv', 'data/sales.json'];
+    let copied = 0;
+    for (const f of files) {
+      const full = path.resolve(f);
+      if (fs.existsSync(full)) {
+        fs.copyFileSync(full, path.join(dest, path.basename(f)));
+        copied++;
+      }
+    }
+    res.writeHead(201, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify({ ok: true, backupDir: dest, filesCopied: copied, createdAt: new Date().toISOString() }));
+  }
+
   if (req.method === 'GET' && url.pathname === '/api/catalog') {
     const products = await Promise.all(PRODUCTS.map(async (p) => {
       const archivePath = path.resolve('releases', p.archive);
