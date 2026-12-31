@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 
 const BASE = 'http://127.0.0.1:4000';
 
-test('Catalog serves all 9 commercial products', async () => {
+test('Catalog serves all 43+ commercial products', async () => {
   const res = await fetch(`${BASE}/api/catalog`);
   assert.equal(res.status, 200);
   const { products } = await res.json();
