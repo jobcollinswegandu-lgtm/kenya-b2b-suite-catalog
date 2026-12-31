@@ -670,5 +670,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(4000, '127.0.0.1', () => {
-  console.log('Kenya B2B Suite Catalog Portal (9 Products + License Engine) live at http://127.0.0.1:4000');
+  console.log('Kenya B2B Suite Catalog Portal (43 Products + License Engine) live at http://127.0.0.1:4000');
 });
