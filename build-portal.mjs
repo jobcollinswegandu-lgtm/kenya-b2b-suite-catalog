@@ -73,7 +73,22 @@ const html = `<!doctype html>
   </div>
 </section>
 
-    <div class="lic-box">
+    <section style="margin-top:20px;background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:18px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+      <div>
+        <h3 style="margin:0;color:#f8fafc;">Fleet Health Telemetry & One-Click Snapshot Backup</h3>
+        <span id="fleetSummary" style="color:#94a3b8;font-size:.82rem;">Polling live engine fleet...</span>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" onclick="loadFleetStatus()" style="padding:7px 12px;border-radius:6px;border:1px solid #334155;background:#1e293b;color:#38bdf8;cursor:pointer;font-size:.82rem;">Refresh Fleet</button>
+        <button type="button" id="backupAllBtn" onclick="triggerFleetBackup()" style="padding:7px 14px;border-radius:6px;border:1px solid #059669;background:#065f46;color:#ecfdf5;cursor:pointer;font-size:.82rem;font-weight:600;">Backup All 43 Engines</button>
+      </div>
+    </div>
+    <div id="backupStatusBanner" style="display:none;margin-bottom:12px;padding:10px 12px;border-radius:8px;background:#064e3b;border:1px solid #10b981;color:#d1fae5;font-size:.82rem;"></div>
+    <div id="fleetChips" style="display:flex;flex-wrap:wrap;gap:6px;max-height:130px;overflow-y:auto;"></div>
+  </section>
+
+  <div class="lic-box">
       <div style="display:flex;justify-content:space-between;align-items:center;">
         <h3 style="margin:0;">Commercial HMAC-SHA256 License Key Issuer</h3>
         <span style="color:var(--muted);font-size:.8rem;">Instant Buyer Activation Key Generator</span>
@@ -204,7 +219,68 @@ async function revokeLicense(licenseKey) {
   loadLicenses();
   
     });
-  </script>
+  
+async function loadFleetStatus() {
+  try {
+    const [catRes, fleetRes] = await Promise.all([
+      fetch("/api/catalog"),
+      fetch("/api/fleet/status")
+    ]);
+    const catData = await catRes.json();
+    const fleetData = await fleetRes.json();
+    const runningMap = new Map((fleetData.running || []).map((r) => [r.slug, r]));
+    const products = catData.products || [];
+    const onlineCount = products.filter((p) => p.online || runningMap.has(p.slug)).length;
+
+    const sum = document.getElementById("fleetSummary");
+    if (sum) sum.textContent = "Live Telemetry: " + onlineCount + " / " + products.length + " engines online (" + runningMap.size + " hub-managed PIDs)";
+
+    const box = document.getElementById("fleetChips");
+    if (box) {
+      box.innerHTML = products.map((p) => {
+        const proc = runningMap.get(p.slug);
+        const isUp = Boolean(p.online || proc);
+        const dot = isUp ? "#10b981" : "#64748b";
+        const bg = isUp ? "rgba(16,185,129,0.12)" : "rgba(15,23,42,0.8)";
+        const stopHtml = proc
+          ? ' <button type="button" onclick="stopFleetEngine(\\'' + p.slug + '\\')" title="Stop PID ' + proc.pid + '" style="margin-left:4px;padding:1px 5px;border-radius:4px;border:1px solid #991b1b;background:#7f1d1d;color:#fecaca;font-size:.68rem;cursor:pointer;">Stop</button>'
+          : '';
+        return '<span style="display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border-radius:999px;font-size:.76rem;background:' + bg + ';border:1px solid #1e293b;color:#e2e8f0;">' +
+          '<span style="width:7px;height:7px;border-radius:50%;background:' + dot + ';"></span>' +
+          p.slug + ' <span style="color:#94a3b8;">:' + p.port + '</span>' + stopHtml + '</span>';
+      }).join("");
+    }
+  } catch {}
+}
+
+async function stopFleetEngine(slug) {
+  await fetch("/api/fleet/stop/" + slug, { method: "POST" });
+  loadFleetStatus();
+}
+
+async function triggerFleetBackup() {
+  const btn = document.getElementById("backupAllBtn");
+  const banner = document.getElementById("backupStatusBanner");
+  if (btn) { btn.disabled = true; btn.textContent = "Creating Snapshots..."; }
+  try {
+    const r = await fetch("/api/suite/backup-all", { method: "POST" });
+    const d = await r.json();
+    if (banner) {
+      banner.style.display = "block";
+      banner.textContent = d.ok
+        ? "Snapshot Complete: Copied " + d.filesCopied + " hub state files into " + d.backupDir + " at " + new Date(d.createdAt).toLocaleTimeString()
+        : "Backup failed: " + (d.error || "Unknown error");
+    }
+  } catch (e) {
+    if (banner) { banner.style.display = "block"; banner.textContent = "Backup error: " + e.message; }
+  } finally {
+    if (btn) { btn.disabled = false; btn.textContent = "Backup All 43 Engines"; }
+  }
+}
+
+loadFleetStatus();
+setInterval(loadFleetStatus, 15000);
+</script>
 </body>
 </html>`;
 

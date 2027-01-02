@@ -636,15 +636,28 @@ const server = http.createServer(async (req, res) => {
       res.writeHead(404, { 'Content-Type': 'application/json' });
       return res.end(JSON.stringify({ error: 'Product not found' }));
     }
-    const already = await checkOnline(prod.port);
-    if (!already && fs.existsSync(prod.dir)) {
-      const child = spawn('node', ['src/server.js'], { cwd: prod.dir, detached: true, stdio: 'ignore' });
+    const entry = fs.existsSync(path.join(prod.dir, 'src/server.js')) ? 'src/server.js' : 'server.js';
+    let already = await checkOnline(prod.port);
+    if (!already && fs.existsSync(path.join(prod.dir, entry))) {
+      const child = spawn('node', [entry], {
+        cwd: prod.dir,
+        env: { ...process.env, PORT: String(prod.port) },
+        detached: true,
+        stdio: 'ignore'
+      });
       ACTIVE_FLEET.set(slug, { pid: child.pid, port: prod.port, startedAt: new Date().toISOString() });
       child.unref();
-      await new Promise((r) => setTimeout(r, 450));
+      for (let i = 0; i < 20; i++) {
+        await new Promise((r) => setTimeout(r, 150));
+        if (await checkOnline(prod.port)) { already = true; break; }
+      }
     }
-    res.writeHead(200, { 'Content-Type': 'application/json' });
-    return res.end(JSON.stringify({ ok: true, url: 'http://127.0.0.1:' + prod.port }));
+    res.writeHead(already ? 200 : 500, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify({
+      ok: already,
+      url: 'http://127.0.0.1:' + prod.port,
+      error: already ? undefined : 'Engine failed to bind port ' + prod.port + ' in ' + prod.dir
+    }));
   }
 
   if (req.method === 'POST' && url.pathname === '/api/license/issue') {
