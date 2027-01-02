@@ -100,7 +100,7 @@
           h("div", "",
             h("div", 'class="top"', h("span", 'class="cat"', p.category) + h("span", 'class="st ' + (p.online ? "ON" : "OFF") + '"', p.online ? "● LIVE :" + p.port : "○ STANDBY :" + p.port)) +
             h("h3", "", p.name) +
-            h("p", "", p.summary) + h("div", "style="font-size:.78rem;margin:6px 0;display:flex;gap:10px;"", "<a href="["https:/","github.com","jobcollinswegandu-lgtm",p.slug].join("/") + " + "" target="_blank" style="color:#38bdf8;">GitHub</a> · <a href="["https:/","gitlab.com","jobcollinswegandu",p.slug].join("/") + " + "" target="_blank" style="color:#fb923c;">GitLab</a> · <a href="/releases/" + p.slug + "-v1.2.0.tar.gz" style="color:#34d399;font-weight:600;">Download v1.1.0</a>")
+      h("p", "", p.summary) + h("div", 'style="font-size:.78rem;margin:6px 0;display:flex;gap:10px;"', '<a href="https://github.com' + p.slug + '" target="_blank" style="color:#58a6ff;">GitHub</a> <a href="https://gitlab.com' + p.slug + '" target="_blank" style="color:#fb923c;">GitLab</a> <a href="/releases/' + p.slug + '-v1.2.0.tar.gz" style="color:#34d399;font-weight:600;">Download v1.2.0</a>')
           ) +
           h("div", "",
             h("div", 'class="price"', p.priceKes) +
@@ -131,6 +131,7 @@
       const box = document.getElementById("keyOut");
       box.style.display = "block";
       box.textContent = "ISSUED LICENSE KEY: " + data.licenseKey;
+  if (typeof loadLicenses === "function") loadLicenses();
     }
     document.addEventListener("DOMContentLoaded", () => {
       document.getElementById("grid").addEventListener("click", async (e) => {
@@ -167,34 +168,34 @@
   loadAudit();
 
   async function loadLicenses() {
-    try {
-      const r = await fetch("/api/licenses");
-      const d = await r.json();
-      const tbody = document.getElementById("licenseLedgerBody");
-      const list = d.licenses || [];
-      if (!list.length) {
-        tbody.innerHTML = "<tr><td colspan="6" style="padding:10px;color:#64748b;">No licenses issued yet. Use the form above to mint your first client key.</td></tr>";
-        return;
-      }
-      tbody.innerHTML = list.map((item) => {
-        const badge = item.revoked
-          ? "<span style="color:#f87171;font-weight:600;">REVOKED</span>"
-          : "<span style="color:#34d399;font-weight:600;">ACTIVE</span>";
-        const revokeBtn = item.revoked
-          ? ""
-          : "<button type="button" onclick="revokeLicense('" + item.licenseKey + "')" style="margin-left:6px;padding:4px 8px;border-radius:4px;border:1px solid #991b1b;background:#7f1d1d;color:#fecaca;cursor:pointer;">Revoke</button>";
-        return "<tr style="border-bottom:1px solid #1e293b;">" +
-          "<td style="padding:8px;">" + item.clientName + "</td>" +
-          "<td style="padding:8px;"><code>" + item.productSlug + "</code></td>" +
-          "<td style="padding:8px;">" + item.tier + "</td>" +
-          "<td style="padding:8px;font-family:monospace;">" + item.licenseKey.slice(0, 18) + "...</td>" +
-          "<td style="padding:8px;">" + badge + "</td>" +
-          "<td style="padding:8px;"><button type="button" onclick="navigator.clipboard.writeText('" + item.licenseKey + "')" style="padding:4px 8px;border-radius:4px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;">Copy</button>" + revokeBtn + "</td>" +
-        "</tr>";
-      }).join("");
-    } catch {}
-  }
-  async function revokeLicense(licenseKey) {
+  try {
+    const r = await fetch("/api/licenses");
+    const d = await r.json();
+    const tbody = document.getElementById("licenseLedgerBody");
+    const list = d.licenses || [];
+    if (!list.length) {
+      tbody.innerHTML = '<tr><td colspan="6" style="padding:10px;color:#64748b;">No licenses issued yet. Use the form above to mint your first client key.</td></tr>';
+      return;
+    }
+    tbody.innerHTML = list.map((item) => {
+      const badge = item.revoked
+        ? '<span style="color:#f87171;font-weight:600;">REVOKED</span>'
+        : '<span style="color:#34d399;font-weight:600;">ACTIVE</span>';
+      const revokeBtn = item.revoked
+        ? ''
+        : '<button type="button" onclick="revokeLicense(\'' + item.licenseKey + '\')" style="margin-left:6px;padding:4px 8px;border-radius:4px;border:1px solid #991b1b;background:#7f1d1d;color:#fecaca;cursor:pointer;">Revoke</button>';
+      return '<tr style="border-bottom:1px solid #1e293b;">' +
+        '<td style="padding:8px;">' + item.clientName + '</td>' +
+        '<td style="padding:8px;"><code>' + item.productSlug + '</code></td>' +
+        '<td style="padding:8px;">' + item.tier + '</td>' +
+        '<td style="padding:8px;font-family:monospace;">' + item.licenseKey.slice(0, 18) + '...</td>' +
+        '<td style="padding:8px;">' + badge + '</td>' +
+        '<td style="padding:8px;"><button type="button" onclick="navigator.clipboard.writeText(\'' + item.licenseKey + '\')" style="padding:4px 8px;border-radius:4px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;">Copy</button>' + revokeBtn + '</td>' +
+      '</tr>';
+    }).join("");
+  } catch {}
+}
+async function revokeLicense(licenseKey) {
     await fetch("/api/license/revoke", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ licenseKey }) });
     loadLicenses();
   }
